@@ -1,40 +1,55 @@
 {
-  "updated_at": "2026년 11월 23일 11:05",
-  "updated_date": "2026-11-23",
+  "updated_at": "2026년 11월 24일 14:40",
+  "updated_date": "2026-11-24",
   "kospi": {
-    "price": 4710.05,
-    "change": -159.91,
-    "pct": -3.28,
-    "label": "약세",
-    "emoji": "🔻"
+    "price": 5043.03,
+    "change": 334.49,
+    "pct": 7.1,
+    "label": "강세",
+    "emoji": "🚀"
   },
   "kosdaq": {
-    "price": 633.15,
-    "change": -12.53,
-    "pct": -1.94,
-    "label": "약세",
-    "emoji": "🔻"
+    "price": 668.49,
+    "change": 22.81,
+    "pct": 3.53,
+    "label": "강세",
+    "emoji": "🚀"
   },
   "sp500": {
-    "price": 6910.39,
-    "change": -265.44,
-    "pct": -3.7
+    "price": 7237.17,
+    "change": 326.78,
+    "pct": 4.73
   },
   "nasdaq": {
-    "price": 22617.73,
-    "change": -1261.47,
-    "pct": -5.28
+    "price": 24089.56,
+    "change": 1471.83,
+    "pct": 6.51
   },
   "usdkrw": {
-    "price": 1347.06,
-    "change": 0.93,
-    "pct": 0.07
+    "price": 1342.64,
+    "change": 0.62,
+    "pct": 0.05
   },
   "news": [
     {
-      "title": "개미들 563조 잃고 빚더미… 외국인은 224조 팔아 수익 - 조선일보",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONnlXamJFWENDSU1ZSjNodXFrTWFWZHRKZUY2NUZzcE05LUs1Zjh6UElwaVlMUEk5M3pIbmpMVTUwZUg1QmJabUphVE9XdlZuLVdJUExrWk1jdW5iUU5nVkdfSFRKSmozdDgwTjhPNzM4NnJKUTJrUXp6X3B3THF6emZsclkyTmtqcWFj?oc=5",
-      "pub": "Sun, 22 Nov 2026 15:52:00 GMT"
+      "title": "\"80% 손실, 주식앱 지웠다\" 개미들 자포자기...증권사도 침묵 - 머니투데이 - 머니투데이",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE95WkJQR3U2UjBWcXhtUFZGMEhJVHhrUDk3U3VyeDFpT2NpN1ZGUElJQ3NmUU9PRDlIX05zQlR4UEhxMDQ0bFFyOGgzX21vWFJIVTJDQUFyV1h1YWhGN0s5UHhRb0lxT1V20gFuQVVfeXFMUFM3aXlaOVk2REJyTWNPMEZoZWVKMGtFRE1PX2dfUUNsWWVGV25aandXZU1Vc3I3UGs4MGNLdkt0bnh3aVJiYllHYzRMajE2M0VYR1hpZ0RhTUZiT1FkVmlXVjh4MWZlS1o5bmFOZWc?oc=5",
+      "pub": "Mon, 23 Nov 2026 07:09:10 GMT"
+    },
+    {
+      "title": "코스피 어디까지 내려가는 거예요? 최후의 보루 ‘증안펀드’ 진짜로 등판할까? - 뉴닉",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE92MVJXVlZ2M09BWHptQ2Q5SjBvdldleHZuOVZ2ZXJZRmFkSFoxVFRNVUlLN1M1TlRGTGhmcnB6Wl9PWnhKSzd5aUxtX0E3enZTN0xZ?oc=5",
+      "pub": "Mon, 23 Nov 2026 08:23:04 GMT"
+    },
+    {
+      "title": "“개미들, 코스피 6000선에서 저가매수…물타기 할 여윳돈 없어” - 동아일보",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBSLVZMOXJ6ano2WlMzVWxtM1BKMzFkVnJRT2JsYXhqbFhLYkZJN2VVeEZacEdkTUlKVzk2TjdqQ3ZmUUxxNGJrd1NXZy1Pd2pfaVZ0S091Y19kZ1Q2cnhOenRaWTlEcGlRS1Zid0RpbllxQlJaYlHSAWZBVV95cUxOaTdNNDZ2SEgxWmVTN2F6UVlCa3lWT3dCNjZ0elQxQnhONlpmblNIQkFBLXZPaEZGYVItcV9hTkowTFNVRnhuTWl2bXhhckVNOTNXUm84dlpNTmY4NHNoWU9UNDZKQXc?oc=5",
+      "pub": "Mon, 23 Nov 2026 08:03:00 GMT"
+    },
+    {
+      "title": "‘증안펀드’ 등판 준비... 주식시장 바닥 신호? - 조선일보",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcFB5aWFFYm1udW9mRjB6dEdOOHVHeXhndjZVZW1JVmNoVUFLRlR4dDlnOU02cV9JY29ZdTVfQ0xvdFZ1WldTaDN2ekY3SThkTlhzT2RYWFpyX1JKcTFqOGRUSVFJWE1GeTFucUhrWHNOQkdRY0lCLUpPX0VfZ25IUURwRGstb3VGemc0?oc=5",
+      "pub": "Sun, 22 Nov 2026 22:56:00 GMT"
     },
     {
       "title": "오늘 증시 ‘블랙먼데이’ 오나…삼성·하이닉스 해외 추정가 급락, 코스피 4500선 위협 - 주간경향",
@@ -45,26 +60,11 @@
       "title": "“코스피 46% 추락했지만 지금은 팔 때 아니다”…한국투자증권, 증안펀드 효과 주목 - 디지털데일리",
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1aa3NsX2FuYnBmeTdzU2Noc2VURGk2dDJEZkpKeGNuRTc3dWtIOTBKbjczSDhFZ0Zid2E2dHBEbE04bzNQM0FiODVOMnYwMmN2Q1pWVVdZUWhsbV83eW9zNVBrMEw?oc=5",
       "pub": "Mon, 23 Nov 2026 00:06:36 GMT"
-    },
-    {
-      "title": "위기의 주식시장…증권사들이 예상하는 코스피 찐바닥은? - 한국경제",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5vdFNLVGhFemtYRk9qbFNMNkliaDcyX19OdG5HTTJ6X3ZfNmVFWXdGUmt3RzlMdEZ5dkZ3ODk2Ykp1MlNSNTlDbno4SlFyWWxhWG9rTGpOcktEdw?oc=5",
-      "pub": "Sun, 22 Nov 2026 23:46:43 GMT"
-    },
-    {
-      "title": "[모닝 리포트] \"코스피 바닥 어디쯤?…4200선 가능성 낮아\" - 뉴스핌",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9sUjF2NnV4VGVEZTFCdk45TjNNRDY2cHk4QzAyeHdFcVdTV1hJNTA2NjFrYkpSMklKd0ViaVEzd1JIVk00dFhpVmFoeVo4cHVoRmNrYXhhSGdlcDl2?oc=5",
-      "pub": "Sun, 22 Nov 2026 23:45:00 GMT"
-    },
-    {
-      "title": "키움증권 \"코스피 최악 땐 4,200선…낙폭 과대에 반등 가능성도\" - 매일경제 마켓",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9XclZFbWNDanEyNnZ2Xy1oTlp5WkFnUU1LOFR3X1ZYOW1kOTV0WkxWSHVsTnRnR1F2YmpzcjhoTnlqN0h2RnpWblR4NWg3NXRoWGc?oc=5",
-      "pub": "Sun, 22 Nov 2026 23:42:02 GMT"
     }
   ],
   "signal": {
-    "text": "시장 조정 국면. 손절보다 비중 축소 후 상황을 지켜보세요.",
-    "type": "negative"
+    "text": "오늘 시장은 강세입니다. 추격 매수보다 보유 전략이 유리할 수 있어요.",
+    "type": "positive"
   },
-  "one_liner": "코스피 🔻 약세 · 코스닥 🔻 약세"
+  "one_liner": "코스피 🚀 강세 · 코스닥 🚀 강세"
 }
