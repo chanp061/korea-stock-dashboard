@@ -1,45 +1,50 @@
 {
-  "updated_at": "2026년 11월 27일 12:52",
-  "updated_date": "2026-11-27",
+  "updated_at": "2026년 11월 28일 12:38",
+  "updated_date": "2026-11-28",
   "kospi": {
-    "price": 4877.01,
-    "change": 165.8,
-    "pct": 3.52,
+    "price": 4915.68,
+    "change": 204.47,
+    "pct": 4.34,
     "label": "강세",
     "emoji": "🚀"
   },
   "kosdaq": {
-    "price": 695.92,
-    "change": 40.21,
-    "pct": 6.13,
+    "price": 708.99,
+    "change": 53.28,
+    "pct": 8.13,
     "label": "강세",
     "emoji": "🚀"
   },
   "sp500": {
-    "price": 7182.78,
-    "change": -18.31,
-    "pct": -0.25
+    "price": 7297.49,
+    "change": 114.71,
+    "pct": 1.6
   },
   "nasdaq": {
-    "price": 23585.8,
-    "change": -147.73,
-    "pct": -0.62
+    "price": 24129.5,
+    "change": 543.7,
+    "pct": 2.31
   },
   "usdkrw": {
-    "price": 1340.94,
-    "change": -2.12,
-    "pct": -0.16
+    "price": 1333.9,
+    "change": -9.16,
+    "pct": -0.68
   },
   "news": [
+    {
+      "title": "\"눈물 쏟고 고개 숙이고\"…코스피 반토막에 전문가들도 '충격' - 한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rVFBzQ2NXOWRKdEM0Z281Rm9PQk5mRVN4dmZMN1dVemFUbFpQaWI1OUpYYnI4ZTZNeFZpckxBdzFicFRhdWhaQV9FTEl2bjZKMGVlbk5COThldw?oc=5",
+      "pub": "Fri, 27 Nov 2026 09:17:01 GMT"
+    },
     {
       "title": "코스피 5개월 만에 반토막…‘주식 사라’ 정부 책임론 확산 - 대구일보",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9tSG1hU0ZCUkJiSUczVlZYNHlhTUMyQ0tUVWNFWmo0RUN4UDJISWVoYUVrS3JnTzROOEQzZHYxUkJVMkk3Z2NoVVVJUUpMeGpCYVAtMnA4RGs1Ym92MUtOV3N6NUhMWUs3?oc=5",
       "pub": "Wed, 25 Nov 2026 08:53:27 GMT"
     },
     {
-      "title": "코스피 또 6%대 추락…\"주식시장 망가지는 건 정부 탓\" 李 과거 발언 재조명 - 매일신문",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE15b2h2bndPUjJEcWIzb0tfSTR3eGtSNmZFT1JPc1F3eENMOVpwZmpGb1Z0LW1xQUNuQ1pBZjNOSVIydGlyWlBhLTJlX21ReWtSdjhKMWZvX1hEZlUwT29Vd2dB?oc=5",
-      "pub": "Wed, 25 Nov 2026 08:09:40 GMT"
+      "title": "코스피 4%·코스닥 8% 급등…증안펀드 기대감 반영됐나 - 한겨레",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAxeWV0aEpXWnUxUlpVU2c5dWU0clFmVTVEZlI0VDZZOUsyc0hTZUxhZEtNMmQxS09Bem5VUXVVRjk0TThsQl9WczJjbGRPTnBEd3lnYUVrMlkyMWpNS2lyX2hibDhtajA?oc=5",
+      "pub": "Fri, 27 Nov 2026 07:39:00 GMT"
     },
     {
       "title": "[한국갤럽] 국내 주식·ETF 투자자 69% '손실봤다', 코스피 전망 상승 37% vs 하락 32% - 비즈니스포스트",
@@ -47,19 +52,14 @@
       "pub": "Fri, 27 Nov 2026 01:25:41 GMT"
     },
     {
-      "title": "AI 거품론 뚫고…\"내년에 코스피 ○○○○까지 간다\" 전망 - 한국경제",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zd0wtTWxiTURaWk1FNTNoa1JCWGVDS0czUEIzNmpyNWl1SG54TE54NFFyWk5NWXRJSjJyMFNwUVZ1STdxanJhZU4xUGY4UG1qdENZT1ctemMxUQ?oc=5",
-      "pub": "Thu, 26 Nov 2026 04:55:04 GMT"
+      "title": "신한증권 \"코스피 급락에도 바닥 판단 아직 일러\" - 매일경제 마켓",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBMaWVVenRxSElpZ1l3SGtQLUtoV19CdlBuOUlzNlg2cXpjREg1YUgxZ0owVm5YZ2lsQjRQZkllQzlOQmk3WDl6UU9TT2w3SjlEU0E?oc=5",
+      "pub": "Thu, 26 Nov 2026 23:40:26 GMT"
     },
     {
       "title": "\"도박판인지 주식시장인지\"...급등락 거듭하는 코스피, 무슨 일? [이슈톺] - YTN",
       "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE94X09mZDJzWll1bTU1YlpjVGZna01PX2Vmc3pvenR0ZjZsNzlWVVFCeDNvYXFFVGtfOXptUjIzMnVOUG9ZRU9OcWNDMEo2RVAwRzF4cHc3NGhKSmRQMXc?oc=5",
       "pub": "Thu, 26 Nov 2026 05:10:00 GMT"
-    },
-    {
-      "title": "코스피, 소폭 상승 출발‥코스닥 장 초반 2%대 오름세 - MBC 뉴스",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9OSTZKazVKZzI5X3Fob1pMbTRFTUJiUFdNdXNPZVVjQzY2UHREd096Vk1VY043OHVBdDdkejJZMlZ1Zk00dm84eUJNU2V0WUhzazF3LWp2MWg1RVh6eGdPNXk2eU4zUHNTQm5HZWx3TDhTanA40gF0QVVfeXFMT01DQjh4aUEyVFRLeXAzRlh1TnhVSnp5QWZtTEZITXZsblVmOUpOQ2NyNGJCS0RFTXJKQldkdDh0Q3RXOFc0UzNWbEhjY19mTkZrSjFCczhNSHg5T1B4UEZkOTN1RlRzRTFoWm5vZWJOTkZFYWw?oc=5",
-      "pub": "Fri, 27 Nov 2026 00:16:10 GMT"
     }
   ],
   "signal": {
