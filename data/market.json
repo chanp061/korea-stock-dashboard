@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026년 11월 29일 11:44",
-  "updated_date": "2026-11-29",
+  "updated_at": "2026년 11월 30일 12:02",
+  "updated_date": "2026-11-30",
   "kospi": {
-    "price": 4915.68,
-    "change": 204.47,
-    "pct": 4.34,
+    "price": 5089.58,
+    "change": 173.9,
+    "pct": 3.54,
     "label": "강세",
     "emoji": "🚀"
   },
   "kosdaq": {
-    "price": 708.99,
-    "change": 53.28,
-    "pct": 8.13,
+    "price": 731.54,
+    "change": 22.55,
+    "pct": 3.18,
     "label": "강세",
     "emoji": "🚀"
   },
@@ -26,40 +26,40 @@
     "pct": 2.31
   },
   "usdkrw": {
-    "price": 1333.9,
-    "change": -9.16,
-    "pct": -0.68
+    "price": 1334.58,
+    "change": 1.58,
+    "pct": 0.12
   },
   "news": [
+    {
+      "title": "“외국인만 224조원 판 코스피, 반토막인데 오르긴 할까요”…당국, 증안펀드 승부수 - 매일경제",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBtelVnUmZPU2NJYTBWbkVuR182ZDRyb0VvM2Y5OFlGYk83Qk12ZkhpbFpUZWg4NV9XS3BjdmVXcXlJdE80ZEhFU0tYV2huSGN6aEE?oc=5",
+      "pub": "Sat, 28 Nov 2026 08:39:46 GMT"
+    },
     {
       "title": "\"눈물 쏟고 고개 숙이고\"…코스피 반토막에 전문가들도 '충격' - 한국경제",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rVFBzQ2NXOWRKdEM0Z281Rm9PQk5mRVN4dmZMN1dVemFUbFpQaWI1OUpYYnI4ZTZNeFZpckxBdzFicFRhdWhaQV9FTEl2bjZKMGVlbk5COThldw?oc=5",
       "pub": "Fri, 27 Nov 2026 09:17:01 GMT"
     },
     {
-      "title": "개미 10명 중 7명 '피눈물'…코스피 전망 물었더니 '의외의 결과' - 이데일리",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZzVlMlBaUGl2THBEYmJNb0NSUWRjYmRlZklnaUMzOFlaLTVvRXlwUnhWbHBOWnhTNmc1NmROR0piYks0OEFjaHM3d1QtYnhTSGVwRFV3Y2lKNmF0eGZJNTM0a1p2ekpuVW9JbTgyUkFWRktJTHFaQWhpcUpOblJESA?oc=5",
-      "pub": "Sat, 28 Nov 2026 14:11:16 GMT"
+      "title": "[이슈 톡톡] 10명 중 7명 \"주식계좌 녹았다\" 코스피 상승 기대는 여전 - MBC 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBWYjRxbnVnWjE5Uk9DUmZzYjdzdFhDNjBsNWhOVXZTdEZmSGxVZmgyZnFQOHBEUkNYWnV5Y3YzMmZseUw2UWIzWEFXZGRsWTAzZWtUN05ZbGFuUkM5UHNTQ1BaaGI4cm9fRTJHYXFKa0pBNUZMT3NERjVB0gF6QVVfeXFMTW9FdzRtY3hBakF0a2lTcHlZSEJuQXVHeWhPcEp4TXc3cDc0Y3Rkamp4cnRraEk0aU9wNmhvSlJBc2pxNHBQbU5OLWNOTG9fREs2cHI1dzVDSlJvdW9sTFVSc2thbnc5TFhaUXdzdG9Yek9PVVgzbnNja3c?oc=5",
+      "pub": "Sun, 29 Nov 2026 22:25:16 GMT"
     },
     {
-      "title": "주식 투자자 10명 중 7명 손실…그래도 코스피 상승 기대는 여전 - 뉴시스",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE01a3l6Ql9oQUZWaVI4aWF0NGVwbHo5ZjNJelZ4emRSOHBQZmNXRE9OZVdVd1A0d2djcE53RWxLSlVlOTZsSTQxcXIwR1JmbFA5bzQyVk5DY3ZCbEx2dkd1YdIBeEFVX3lxTE1mejVSRHNISHZ2Um8zLTB5ODFqVWxmZXlWRzNId1VuRFc2YmpXSXJKVndHS2RZUFc5MVZVZGdzaS1sektaaHhXSm5vc0RJS2dXQnNXYTJMazZOMjJzVkl4NFRxMmZkMUI1LW9mVEt1N283OEtwZ0s0Mg?oc=5",
-      "pub": "Sat, 28 Nov 2026 07:12:00 GMT"
+      "title": "코스피·코스닥, 상승 출발...'증시안정펀드' 기대감 - YTN",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5FSGlKYTFLVUptcE9teC00WXMzS0QxZUZtMWt5cDhidjdXSjJPRHNlTGtEdWRDRFRFVGJyZ3RNb0dnSWdwSjd6Q0pMenB1RHd4SkhYZUwwYnA5Qm01Tnc?oc=5",
+      "pub": "Mon, 30 Nov 2026 00:29:00 GMT"
     },
     {
-      "title": "개미 10명 중 7명 손실 봤는데…고개 드는 '코스피 바닥론' - 한국경제",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9DT0F3M0dRY1h4UmNtSUhvZnRscFFnTnJZQlFaejg1T0tSUUxpXy1iQXZLakZXUHZNWFY1XzhYY09wX3QxYjZia2hPS1FJN1JGenp5NXZBOExhZw?oc=5",
-      "pub": "Sat, 28 Nov 2026 12:51:04 GMT"
+      "title": "블룸버그도 놀란 코스피 폭등락…닷컴버블 붕괴 때보다 큰 수익률 변동폭 - 매일경제 마켓",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE16aWZ3V3dhYTlDSm5pOXRYVGpSV1hfM2Q3dm42QjZCOWZtOTMxM0pfX2M3UldKejNLVFIyOW9MYXVwdF85YzNIOW1oYU1QRnRvcUE?oc=5",
+      "pub": "Mon, 30 Nov 2026 01:01:05 GMT"
     },
     {
-      "title": "“외국인만 224조원 판 코스피, 반토막인데 오르긴 할까요”…당국, 증안펀드 승부수 - 매일경제 마켓",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1RZ2RHQXRwOWxGTTI2WnhWUnQ3dHgyaE5oN2VPOHBLdnAtc1VpV2lQV2FFdGpFeUV6WDk0c2RLYnNyRnhtUVkxMGxqWW5UZGFZclE?oc=5",
-      "pub": "Sat, 28 Nov 2026 08:39:46 GMT"
-    },
-    {
-      "title": "‘반토막 코스피’에 촛불든 투자자들… “증시 정상화 대책 마련해야” - 세계일보",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE56bVpYdk1HcEVoeHVaaElaamFOVlZ3S19QNU9aZnFhOUYwVFFPSWtiSHpoaHpZS256ZDFRdHV6RmpSX0pXNEZzRXFlcFBqLXdEM0xJRVF0YmzSAVRBVV95cUxObjZJR2F3czdySnJsZWdpNlVsR2N6SFhRRUY2Um51Qi10MjVPOWViZExLaGZCdllRLU51QXVfdDhQdFkyZXJ5UGdfSGtSek9PU1RTVEg?oc=5",
-      "pub": "Sat, 28 Nov 2026 11:28:22 GMT"
+      "title": "블룸버그 “코스피 급등락, 닷컴버블 붕괴 때보다 심해” - Chosunbiz",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPX3Z1Wl9ibVpvbEh3amduVWd5NENLUjNwalI5NEJNRzQ5Y2hkQ2prX0lfR195Yk1XR2lkQk5pODBaMDg0Z1pnaExmdzI0TzlyYk1MVWpmaUlzUnFnZFQyMWlmeEU1WnFDMm1LekFGTUxlaTYtd1RYT3FCZjhFVTZtOU9MSHhEWVh0SVdJR3JTc2pFSnBzTW9QdnQ5ZE1NUdIBsgFBVV95cUxOTXZnaFpzTTE2NlA4YXBLWjhHRjdaazlubTBwYnlmZTBPOXA5TzE3NDdwbDhIc00tbFBnSDBORkw1QWVYWWZGS0trOE1nd0VJZnMwOXNFa09UYkVVRkxNaGhXdFNORkRFa2tqckt4aWtzSC0tZUY1Nk9zYWwweE9kbEpQZVpCR1F3MThzM3RZU3l6T1dQZS1fVllFTjdqSFpPQnhSS2FsejRHTzRlM1NSNjd3?oc=5",
+      "pub": "Mon, 30 Nov 2026 00:05:00 GMT"
     }
   ],
   "signal": {
