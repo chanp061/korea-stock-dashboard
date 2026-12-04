@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026년 12월 04일 06:15",
+  "updated_at": "2026년 12월 04일 19:52",
   "updated_date": "2026-12-04",
   "kospi": {
-    "price": 5518.27,
-    "change": 169.41,
-    "pct": 3.17,
-    "label": "강세",
-    "emoji": "🚀"
+    "price": 5241.55,
+    "change": -276.72,
+    "pct": -5.01,
+    "label": "약세",
+    "emoji": "🔻"
   },
   "kosdaq": {
-    "price": 756.13,
-    "change": 24.41,
-    "pct": 3.34,
-    "label": "강세",
-    "emoji": "🚀"
+    "price": 711.39,
+    "change": -20.81,
+    "pct": -2.84,
+    "label": "약세",
+    "emoji": "🔻"
   },
   "sp500": {
     "price": 7405.98,
@@ -26,45 +26,45 @@
     "pct": 0.34
   },
   "usdkrw": {
-    "price": 1318.06,
-    "change": -8.24,
-    "pct": -0.62
+    "price": 1322.61,
+    "change": 5.09,
+    "pct": 0.39
   },
   "news": [
     {
-      "title": "\"손절 타이밍은 이미 지났습니다\"…주식갈아타면 안 되는 이유는? | 한지영 키움증권 연구원 - 머니투데이",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9wRy0zMjFmZ0NjY1MwS1Vpbmd0eTViczY5OTBfX1BXdFZGbW1EZmZyRFpqVHR1OExQREtvVWM3aEZoendNTjZBajFyenR4bEc3Q3BV?oc=5",
-      "pub": "Thu, 03 Dec 2026 00:00:25 GMT"
+      "title": "코스피 1% 넘게 급락 전환…나스닥 선물도 음전(상보) - 연합인포맥스",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9xNlo0bVhmRFN5Z3hvR0hkUUUyek5zOU1qX1dTMEdKelc0emUwY2o5RlRrdzlCZGplWVE1ckVBUklFbFVMNVY5c1ZQYVdFZXVUUF90bmVvTFYtNElCOVkwekgxQUpoQzRrWUVIbjVJSHk?oc=5",
+      "pub": "Fri, 04 Dec 2026 03:00:00 GMT"
     },
     {
-      "title": "[마감시황] 코스피, 6거래일 연속 상승…한 달 만에 5500선 회복 - 뉴스핌",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1yM215alJTbGxhNHh0NnRIMnZ3SFdxRllZbTBsWUpNdFgwcjlYNkVEaVd4Ul9scnZaOExrNW1lVk9HcWtDM2xKWktYcUdUdzdVSWZzYnVSbGs4QlBH?oc=5",
-      "pub": "Thu, 03 Dec 2026 07:04:00 GMT"
+      "title": "[1203마감체크] 코스피, 외국인·기관 쌍끌이 매수에 5500선 탈환...6거래일 연속 상승 - 인포스탁데일리",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sUERoTktnSHhVdTdxa3hPbFozRXdKOWozR2wwM0hVN21DWDN5b0JUOW8yTlZrV3dsVFQtN21lMmlnTloxdHk1NEZORmRRcEtZRTY0U085WWczY01HX3UtOFFHWEdqRUZjOWJqd0RoRGhoaEs1aXc?oc=5",
+      "pub": "Thu, 03 Dec 2026 08:11:23 GMT"
     },
     {
-      "title": "'이번엔 개미 꼬시기 아니겠지'…코스피 9300 전망에 두근두근 [분석+] - 한국경제",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wWlVNdlp3OVBaN3o3RWVUaTBIMzMwWXJyR24xa2QtaW1YeThnTnNMRW9iclRxTnRUbGpUdGdMMkNlZlFreDh4UUgtUURxd01OZnVBZHhNZnJGZw?oc=5",
-      "pub": "Wed, 02 Dec 2026 06:19:10 GMT"
+      "title": "코스피 돌연 주르륵, 5400 깨졌다...'오픈AI 매출부진' 외인 순매도 - 머니투데이",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9sN1lKN1g3TVpKcXFyLVZLdlc4UmFDNHl0UUpXb08yU1RwWTJBVmdDUERZbmtJUzhpWldyaHh0MXZuWU1qaDhPMHllcGFlYjE3WTNnTzRHZ1E3a0kwbHZjTnA0cW9hVS0w0gFuQVVfeXFMUFVidm5mbm8wUFBpZ0hlZEhhc3dKc1FMSmdKbHNTWHRyMHFMVDJsVnZYZXZIbDBNRVpTMm1fcEhrNGQ3VU5BOTFpWEtTd21NN25OTVRIUURWbWdQYWVtcWlQb2ZsYVUxU0N6R0F4TWc?oc=5",
+      "pub": "Fri, 04 Dec 2026 03:50:20 GMT"
     },
     {
-      "title": "[2027 증시전망] 삼성證 \"코스피 상단 8,500…2분기 반도체 증설이 변곡점\" - 연합인포맥스",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5QeDRxR0FWbFRRaDA0SU9oZjJVNFk2R0tDelFkamx5d0VDdFBNZ3ZiMm1ZTGMwREs0Vy1ydnhEbW43WTY3dmxxUTktVmtvQnpYYmVOb3I5YlpDWlI0NXpRVms3ekYyZFRhZW9JYklBZ3U?oc=5",
-      "pub": "Tue, 01 Dec 2026 01:19:00 GMT"
+      "title": "코스피 5% 급락 마감…삼성전자 6%↓ 하이닉스 6.2%↓ - 한겨레",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE41MkFDYmFBaHF4TUdycnFSWHQ0ZEpEam0wVk9sNEFCYkJZd0lZRVR3N1ItSUFPSWZLaEdpTnhvclhhZTE2Rk5qQnVYSkxDSG50UVE3STJHYjZBb1ZWS3I2c2R6eUtDd1k?oc=5",
+      "pub": "Fri, 04 Dec 2026 10:34:00 GMT"
     },
     {
-      "title": "내년 코스피 9000→7500→7000으로…말 바꾼 월가 “그래도, K-주식 사라” 이유가 - 전자신문",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1FQnBBaHB2V3hKY0Q4OXFjaXNVMnZ1ZHNWX09NTUZKV1VKU2hNRkk0LVRRcW51ZDRISy1xbjBfZ2NTbXVZdDIyNjZGQTNSZw?oc=5",
-      "pub": "Tue, 01 Dec 2026 08:16:49 GMT"
+      "title": "하이닉스로 14억 날리고도…63억 벌어들인 주식 고수 비법 - 한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9rdXlPZUhfN1lUVlh0N3ZTTmNpY1QxdE9kTC1YeW9ZaGZraG96ZDNoaUZTMkRZc1c0TW9SVmI1aXAtZDByd1pLZmIzY3BiXzdZVkJPbjlhY2FEdw?oc=5",
+      "pub": "Thu, 03 Dec 2026 12:14:10 GMT"
     },
     {
-      "title": "[박정식의 국내 주식시황] 엔비디아에 또 규제 악재…코스피 5300선 지켜낼까 - 뉴스퀘스트",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA1ZkRmemJPN3pQZk9NUy12c0lCdUFFbC1BZ1pILXU1aG9ESnhtTzB0aXV5bXc3T0pxYnByaWdzbGRnX3NmMXpybnk4c2lQRDJxQXluVXM0Zjh2MlZ4d3VYa3JERmJIN0x2WnJPdG9HZw?oc=5",
-      "pub": "Wed, 02 Dec 2026 23:13:23 GMT"
+      "title": "“삼전닉스만 82조 사들였다”…올해 코스피 그나마 떠받친 '역대급 큰손'은 - 전자신문",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBXejlPbWxJTFd6YVEtb3RnMmdiczBkREgybHNwT0wyTXZ4ZjZXSFZHUC1XVTNOUDY0ZmY4T0Rtd1hka0VIZm0wNzd6LUQ1UQ?oc=5",
+      "pub": "Thu, 03 Dec 2026 08:27:21 GMT"
     }
   ],
   "signal": {
-    "text": "오늘 시장은 강세입니다. 추격 매수보다 보유 전략이 유리할 수 있어요.",
-    "type": "positive"
+    "text": "시장 조정 국면. 손절보다 비중 축소 후 상황을 지켜보세요.",
+    "type": "negative"
   },
-  "one_liner": "코스피 🚀 강세 · 코스닥 🚀 강세"
+  "one_liner": "코스피 🔻 약세 · 코스닥 🔻 약세"
 }
