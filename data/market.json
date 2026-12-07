@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026년 12월 06일 11:53",
-  "updated_date": "2026-12-06",
+  "updated_at": "2026년 12월 07일 11:56",
+  "updated_date": "2026-12-07",
   "kospi": {
-    "price": 5241.55,
-    "change": -276.72,
-    "pct": -5.01,
-    "label": "약세",
-    "emoji": "🔻"
+    "price": 5257.12,
+    "change": 15.57,
+    "pct": 0.3,
+    "label": "소폭 강세",
+    "emoji": "📈"
   },
   "kosdaq": {
-    "price": 711.39,
-    "change": -44.74,
-    "pct": -5.92,
-    "label": "약세",
-    "emoji": "🔻"
+    "price": 709.88,
+    "change": -1.51,
+    "pct": -0.21,
+    "label": "보합",
+    "emoji": "➡️"
   },
   "sp500": {
     "price": 7297.07,
@@ -26,45 +26,45 @@
     "pct": -2.37
   },
   "usdkrw": {
-    "price": 1322.7,
-    "change": 5.18,
-    "pct": 0.39
+    "price": 1316.05,
+    "change": -2.03,
+    "pct": -0.15
   },
   "news": [
     {
-      "title": "주가 누르면 세금 더 낸다…저PBR株 반란 시작될까[갈림길 선 코스피①] - 뉴시스",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBvZWxoUGFPRTBWbUVTX3VEcWVYazc3YnpzR1NwNHNjWVhJb3lhbDVPdk9zdHk4VVZPM25RZ3Vldi1XdnVXcHZCNGlfR2l2VG94bnlfM3VoU3QzNmN0Yk5LRNIBeEFVX3lxTE9FZFdnTXNmQy00Tl9hYUtHRUxRVWxmaFpGdTA5TENYOU10aGR5QUg0dDQ4Q0NUeE0yOW4wNHZHRncwN3Y0c0Rncy12NF9NLXVsdTVHaDBvU0dBbjhpU2o0dThjYl9Tb3N5UDF5NHJHUldWWDZNdWkyMg?oc=5",
-      "pub": "Fri, 04 Dec 2026 23:00:00 GMT"
+      "title": "오픈AI發 충격에도 코스피 장초반 강세 - 머니투데이",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9JYU5STmJrNS1STnA3V2FGYlFkTVVTR244aHRTRnUzZWcxcXZIbUMwSVc5bThwY29qQjdNcmlGT0p5dDZxWFExcXdVU2kwTV8zVGEwdHZkZ3p4NGp6bXpmVWluS21XS2di0gFuQVVfeXFMTWgyWWprNE9NcGhpYjVqMGJ0Tm5fa0VPVWY3cGg0YUZJY2g1dVB5Q1BtZmJzUU53NTdQTUtvelhBU1pfYkp5UkJFU3pfTEFUdy1PSlplejJOVlRQNjdGOENKV1RCSlJOODJ3S1pUV0E?oc=5",
+      "pub": "Mon, 07 Dec 2026 00:35:56 GMT"
     },
     {
-      "title": "코스피 1% 넘게 급락 전환…나스닥 선물도 음전(상보) - 연합인포맥스",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9xNlo0bVhmRFN5Z3hvR0hkUUUyek5zOU1qX1dTMEdKelc0emUwY2o5RlRrdzlCZGplWVE1ckVBUklFbFVMNVY5c1ZQYVdFZXVUUF90bmVvTFYtNElCOVkwekgxQUpoQzRrWUVIbjVJSHk?oc=5",
-      "pub": "Fri, 04 Dec 2026 03:00:00 GMT"
+      "title": "고점 대비 44% 빠진 코스피…버핏이라면 한국 주식 담았을까 - 한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5hNVlfRk1aVFBRYlJ6ZDVMTnI5cHVGX2NSSFYxaUdNcVBnaXA3aUJ2S0p3X0xEdktTTXFyeDhJSGFrVXROam1Bb0hOeTFGRDdPMXNqVGt5SkpGZw?oc=5",
+      "pub": "Fri, 04 Dec 2026 08:00:00 GMT"
     },
     {
-      "title": "“코스피 5% 폭락했는데”…美 증시 ‘24시간 거래’의 공습 [머니+] - 에너지경제신문",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xQkhnalNyUkV0OWZGdlpDanFxc2VLMkQ0bjFTeDI1Vy1aUzFGblVGcFZCd0drRGlfb1FUQmQwXzBvb09tT2lYNEdjTV9HQnBSRC1feWtDbGRSUjg?oc=5",
-      "pub": "Sat, 05 Dec 2026 03:21:26 GMT"
+      "title": "“개미들 고점 매수 물량 쌓였다”…신영證 “코스피 반등해도 6000선 부담” - 디지털데일리",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9vTVJTOWFPSW42VmhCN1lVZFRHODEzYzdwbWx1ZkJtMUtjbEQ5LTZjand5eDd4YzhsSi1Wd05yMmdTcHE0c0tmTm9sZzZzTV9jTmwydnN1VUh2d3c1TS10anNR?oc=5",
+      "pub": "Mon, 07 Dec 2026 02:01:34 GMT"
     },
     {
-      "title": "코스피 돌연 주르륵, 5400 깨졌다...'오픈AI 매출부진' 외인 순매도 - 머니투데이",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9sN1lKN1g3TVpKcXFyLVZLdlc4UmFDNHl0UUpXb08yU1RwWTJBVmdDUERZbmtJUzhpWldyaHh0MXZuWU1qaDhPMHllcGFlYjE3WTNnTzRHZ1E3a0kwbHZjTnA0cW9hVS0w0gFuQVVfeXFMUFVidm5mbm8wUFBpZ0hlZEhhc3dKc1FMSmdKbHNTWHRyMHFMVDJsVnZYZXZIbDBNRVpTMm1fcEhrNGQ3VU5BOTFpWEtTd21NN25OTVRIUURWbWdQYWVtcWlQb2ZsYVUxU0N6R0F4TWc?oc=5",
-      "pub": "Fri, 04 Dec 2026 03:50:20 GMT"
+      "title": "코스피 흔들리자 “결국은 미국”…개미들 하반기 美 주식·채권 역대 최대 순매수 - 미주중앙일보",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBkejJBT3ZRQmdkX3R0X0ZhT2VzOWJYNGlycE1lX1pneWZtUHpJTldzVU1BUHBCQTY3cUllVEJSUzlNTE9SZ3oyVjZBMFJnam5Jc2FtZ0hlVUxBMktGb2JiYjJ3?oc=5",
+      "pub": "Sun, 06 Dec 2026 05:47:00 GMT"
     },
     {
-      "title": "코스피 ＇9000→5000＇ 추락하는 동안…개미들 돈 몰린 곳 봤더니 - 한국경제TV",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9wUGtVYjNpMWJmRzh2UDk4YXpIMGk0a3FJalBBNml4bEFEWVpNYXJWSTNjTkphdFQ0MllOV0VWYkxlbEtFT2FfQmFibzNQeW1vaDVnNDF1NHNTOXprUWNQVnBKYTlRR1MzRkh0azlXUjhGVGo4aDZv?oc=5",
-      "pub": "Sat, 05 Dec 2026 22:34:00 GMT"
+      "title": "코스피 반등 기대…외인, 반도체 매수 다시 나설까? - 스트레이트뉴스",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE14TEJkeVRFN0dtQVhUdGR0aXJkNVhyTExZRndCdjdhd0wtRGFuWGZuaG9mNkZXUUdnWms5NVRIdGlqS3Y3YzNqLUZzMkl5U3EwczhIUmp1TGlKb1VHYWw0Y2kwQ1VsWi0tRUZmX2VSUXZjZzTSAXdBVV95cUxQN1M0dE5pRDczMWdqWGlBcERheVlualQtaXZGbUUyZE1KWlVTbzJ6YmVsNVEtTFNqdXRRWmppQ2F1MlJLaGcwLWk1d0JWc2hSd0pGUWtib1hrWmpBZ2VCRURUamhTQndqMXNLbWJYYlFhQmZURjJZaw?oc=5",
+      "pub": "Sun, 06 Dec 2026 23:36:51 GMT"
     },
     {
-      "title": "코스피 장중 문 여는 나스닥…국내 증시 수급 시험대 - 메트로신문",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBOU1duRlpob3VzVUlna3h5QWRjb1UtRFhCTUs4NHJ3cTFlNUV5SUphdHEzNWRsYkRHRENnNnFRMWhDUHR5OHV3clJySmloLV83czBaNm05TmJ6aDJYWWF1cw?oc=5",
-      "pub": "Sat, 05 Dec 2026 22:12:50 GMT"
+      "title": "다음주부터 밤낮없이 美주식 산다…코스피 수급은? - 매일경제",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1EVW1OZUt4SWI4SWtXaVVOcGRNR0tBYVZiY1QyTVJHMy1HYXZDTVZBRkRCa1NLZ2tGX3BTVVNvVkpqUWFzZkEtcHFCRWRuQ2JPcUNzWQ?oc=5",
+      "pub": "Sun, 06 Dec 2026 04:43:13 GMT"
     }
   ],
   "signal": {
-    "text": "시장 조정 국면. 손절보다 비중 축소 후 상황을 지켜보세요.",
-    "type": "negative"
+    "text": "소폭 상승권. 뚜렷한 방향성보다 관망이 적절합니다.",
+    "type": "neutral"
   },
-  "one_liner": "코스피 🔻 약세 · 코스닥 🔻 약세"
+  "one_liner": "코스피 📈 소폭 강세 · 코스닥 ➡️ 보합"
 }
