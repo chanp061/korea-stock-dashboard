@@ -1,70 +1,70 @@
 {
-  "updated_at": "2026년 12월 07일 11:56",
-  "updated_date": "2026-12-07",
+  "updated_at": "2026년 12월 08일 16:21",
+  "updated_date": "2026-12-08",
   "kospi": {
-    "price": 5257.12,
-    "change": 15.57,
-    "pct": 0.3,
-    "label": "소폭 강세",
-    "emoji": "📈"
+    "price": 5328.41,
+    "change": 104.47,
+    "pct": 2.0,
+    "label": "강세",
+    "emoji": "🚀"
   },
   "kosdaq": {
-    "price": 709.88,
-    "change": -1.51,
-    "pct": -0.21,
-    "label": "보합",
-    "emoji": "➡️"
+    "price": 729.53,
+    "change": 18.14,
+    "pct": 2.55,
+    "label": "강세",
+    "emoji": "🚀"
   },
   "sp500": {
-    "price": 7297.07,
-    "change": -108.91,
-    "pct": -1.47
+    "price": 7222.54,
+    "change": -74.53,
+    "pct": -1.02
   },
   "nasdaq": {
-    "price": 24186.78,
-    "change": -586.22,
-    "pct": -2.37
+    "price": 23826.03,
+    "change": -360.74,
+    "pct": -1.49
   },
   "usdkrw": {
-    "price": 1316.05,
-    "change": -2.03,
-    "pct": -0.15
+    "price": 1320.38,
+    "change": 7.88,
+    "pct": 0.6
   },
   "news": [
     {
-      "title": "오픈AI發 충격에도 코스피 장초반 강세 - 머니투데이",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9JYU5STmJrNS1STnA3V2FGYlFkTVVTR244aHRTRnUzZWcxcXZIbUMwSVc5bThwY29qQjdNcmlGT0p5dDZxWFExcXdVU2kwTV8zVGEwdHZkZ3p4NGp6bXpmVWluS21XS2di0gFuQVVfeXFMTWgyWWprNE9NcGhpYjVqMGJ0Tm5fa0VPVWY3cGg0YUZJY2g1dVB5Q1BtZmJzUU53NTdQTUtvelhBU1pfYkp5UkJFU3pfTEFUdy1PSlplejJOVlRQNjdGOENKV1RCSlJOODJ3S1pUV0E?oc=5",
-      "pub": "Mon, 07 Dec 2026 00:35:56 GMT"
+      "title": "Dip Buyers Are Keeping the Rebound Alive",
+      "link": "https://finance.yahoo.com/m/39a9382f-7ced-324d-a420-3168fc1b9240/dip-buyers-are-keeping-the.html?.tsrc=rss",
+      "pub": "Mon, 30 Nov 2026 13:51:59 +0000"
     },
     {
-      "title": "고점 대비 44% 빠진 코스피…버핏이라면 한국 주식 담았을까 - 한국경제",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5hNVlfRk1aVFBRYlJ6ZDVMTnI5cHVGX2NSSFYxaUdNcVBnaXA3aUJ2S0p3X0xEdktTTXFyeDhJSGFrVXROam1Bb0hOeTFGRDdPMXNqVGt5SkpGZw?oc=5",
-      "pub": "Fri, 04 Dec 2026 08:00:00 GMT"
+      "title": "Futures point to Black Friday gains on Wall Street as global markets welcome U.S. resilience",
+      "link": "https://www.marketwatch.com/story/futures-point-to-black-friday-gains-for-wall-street-as-global-markets-welcome-u-s-resilience-ad6bcef2?.tsrc=rss",
+      "pub": "Thu, 26 Nov 2026 13:41:00 +0000"
     },
     {
-      "title": "“개미들 고점 매수 물량 쌓였다”…신영證 “코스피 반등해도 6000선 부담” - 디지털데일리",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9vTVJTOWFPSW42VmhCN1lVZFRHODEzYzdwbWx1ZkJtMUtjbEQ5LTZjand5eDd4YzhsSi1Wd05yMmdTcHE0c0tmTm9sZzZzTV9jTmwydnN1VUh2d3c1TS10anNR?oc=5",
-      "pub": "Mon, 07 Dec 2026 02:01:34 GMT"
+      "title": "Bank of Korea Rate Hike Meets KOSPI Struggles: Can Chips Carry Korea?",
+      "link": "https://beincrypto.com/bank-of-korea-rate-hike-kospi/?.tsrc=rss",
+      "pub": "Thu, 26 Nov 2026 01:55:00 +0000"
     },
     {
-      "title": "코스피 흔들리자 “결국은 미국”…개미들 하반기 美 주식·채권 역대 최대 순매수 - 미주중앙일보",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBkejJBT3ZRQmdkX3R0X0ZhT2VzOWJYNGlycE1lX1pneWZtUHpJTldzVU1BUHBCQTY3cUllVEJSUzlNTE9SZ3oyVjZBMFJnam5Jc2FtZ0hlVUxBMktGb2JiYjJ3?oc=5",
-      "pub": "Sun, 06 Dec 2026 05:47:00 GMT"
+      "title": "The Hottest AI Stock Right Now Is Exactly the Problem With the Trade",
+      "link": "https://finance.yahoo.com/m/21348e82-d2b5-3ed8-8fba-66fae9f7e762/the-hottest-ai-stock-right.html?.tsrc=rss",
+      "pub": "Mon, 07 Dec 2026 15:44:00 +0000"
     },
     {
-      "title": "코스피 반등 기대…외인, 반도체 매수 다시 나설까? - 스트레이트뉴스",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE14TEJkeVRFN0dtQVhUdGR0aXJkNVhyTExZRndCdjdhd0wtRGFuWGZuaG9mNkZXUUdnWms5NVRIdGlqS3Y3YzNqLUZzMkl5U3EwczhIUmp1TGlKb1VHYWw0Y2kwQ1VsWi0tRUZmX2VSUXZjZzTSAXdBVV95cUxQN1M0dE5pRDczMWdqWGlBcERheVlualQtaXZGbUUyZE1KWlVTbzJ6YmVsNVEtTFNqdXRRWmppQ2F1MlJLaGcwLWk1d0JWc2hSd0pGUWtib1hrWmpBZ2VCRURUamhTQndqMXNLbWJYYlFhQmZURjJZaw?oc=5",
-      "pub": "Sun, 06 Dec 2026 23:36:51 GMT"
+      "title": "AI Angst Undercuts Asian Stock Markets",
+      "link": "https://finance.yahoo.com/markets/world-indices/articles/ai-angst-undercuts-asian-stock-104226080.html?.tsrc=rss",
+      "pub": "Wed, 25 Nov 2026 10:42:26 +0000"
     },
     {
-      "title": "다음주부터 밤낮없이 美주식 산다…코스피 수급은? - 매일경제",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1EVW1OZUt4SWI4SWtXaVVOcGRNR0tBYVZiY1QyTVJHMy1HYXZDTVZBRkRCa1NLZ2tGX3BTVVNvVkpqUWFzZkEtcHFCRWRuQ2JPcUNzWQ?oc=5",
-      "pub": "Sun, 06 Dec 2026 04:43:13 GMT"
+      "title": "AI Jitters Roil Asian Stock Markets",
+      "link": "https://finance.yahoo.com/markets/world-indices/articles/ai-jitters-roil-asian-stock-103847073.html?.tsrc=rss",
+      "pub": "Mon, 23 Nov 2026 10:38:47 +0000"
     }
   ],
   "signal": {
-    "text": "소폭 상승권. 뚜렷한 방향성보다 관망이 적절합니다.",
-    "type": "neutral"
+    "text": "오늘 시장은 강세입니다. 추격 매수보다 보유 전략이 유리할 수 있어요.",
+    "type": "positive"
   },
-  "one_liner": "코스피 📈 소폭 강세 · 코스닥 ➡️ 보합"
+  "one_liner": "코스피 🚀 강세 · 코스닥 🚀 강세"
 }
