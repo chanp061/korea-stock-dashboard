@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026년 12월 12일 20:38",
-  "updated_date": "2026-12-12",
+  "updated_at": "2026년 12월 13일 18:22",
+  "updated_date": "2026-12-13",
   "kospi": {
     "price": 5064.32,
     "change": -286.77,
@@ -22,7 +22,7 @@
   },
   "nasdaq": {
     "price": 23587.96,
-    "change": 253.62,
+    "change": 253.66,
     "pct": 1.09
   },
   "usdkrw": {
@@ -32,9 +32,9 @@
   },
   "news": [
     {
-      "title": "‘네 마녀의 날’ 코스피 흔들까…FOMC·미국 물가까지 겹친 10일 주목 - 전남일보|진일보",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBNdU4yclhlSFVnUk1xa0Nmc0MxNFRTMmx6dnpGbjFjWWJSaFpNd0ktd1B6UjNfTnR2bVhIR0xLcXUtcEV6OFRlUHo4cW1OaThfQ09UQ0RHemRBWlRzNXM5d2tkbUxNRVpsWkNvMDNVaw?oc=5",
-      "pub": "Wed, 09 Dec 2026 15:15:00 GMT"
+      "title": "거래도, 손바뀜도, 관심도 줄었다… 코스피 ‘3중 가뭄’ - 서울경제",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ub2EwbVgxZ0h0NkpMc0dRWlE1cnhpN3JmUGRQSUYzNzAtTUU2WDNJMTBTZldveGdndno5MmNYUGUxSVdwZGFFd1FvM3VnZjljVnfSAVNBVV95cUxNQnYxdWZXdlprYm9NdG95aFJmcGZLejhQTnF5QkxnMnFMckZCbENLSGNzcm9CMjNwbzVPU2hMWHBVTzZzY2Y1QjloNXZybDFFaEgwaw?oc=5",
+      "pub": "Sun, 13 Dec 2026 09:12:23 GMT"
     },
     {
       "title": "“코스피 또 폭락 사태 올 것…‘이것’ 사야 두발 뻗고 7% 번다” - 중앙일보",
@@ -42,24 +42,24 @@
       "pub": "Fri, 11 Dec 2026 05:41:41 GMT"
     },
     {
+      "title": "주식 손실에 밤잠 설친다면…3억 잃은 정신과 의사의 조언 - 이데일리",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbzBpZU4yQTVOQ2JJZ214aDdiZmc2b0g2akNVSmNhRVVKc3owc1dIQ09uaExKTXRjaGo4QmxVdVNZMDF3M2Nmb0NHRzh6c2NZRXgzR2s2dThLSnRZVTJrVWlzOENEOW1GeVlsczVnNm9JNXE0M3FVRTZtd1Exd0tZeQ?oc=5",
+      "pub": "Sat, 12 Dec 2026 07:50:41 GMT"
+    },
+    {
       "title": "[마감] AI 신용위험에 코스피 5% 급락… 5천선 위태 - IT조선",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5lal9OYnN6Z3ZNMG9oUUdCOVFFYmlyOEQ3bVJQdnJJc3Z3X05BUFRCR1o3ejR1MHNwYjhXaEFXZW1vd1ptV05rREpjU0NrMFUyMTQ3bGNnOGN5bnFKS1BMY25mbExGRTNXdktCLWEtbU7SAXRBVV95cUxPRzZvM3ExTl9UNE9fTWFGWjBvczVLWEFrS1k4STZScHRNbUVsOFlneGpubVZzRHpvMzk5RVJwTUc2Z0pHVDdlWF9MTTAtZ0xuaXp4bVJzN3JVZXI1VjlPTk9QLXdZenZiT0hCV1QxNi1IbDFiYg?oc=5",
       "pub": "Fri, 11 Dec 2026 07:12:00 GMT"
     },
     {
-      "title": "코스피 75% 뛰어도 가계 돈은 국내 증시 외면 … \"세금이 길 막아\" - 뉴데일리 경제",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBZeV9Rd0dJLTF5c0ExUmJUaXN1ZEtNdUhvUFA1a1J0OE5zSThfYUduYVBzQjNNSXdEbGc1OW1ZZzNVVUFLdTM5a2hrZVJ5Um5aeVQycHkyRWl5ZWlpOF9SM050eVVDX2xnaWFDa1lvX3hCc2VJcXNrTFFvZ9IBgAFBVV95cUxNVDE4ekh4aXdRcVpiVmtuaU1UUXI1aVVOcHU3cURwaElWNF9XSVREaXR0UEt5VTdJbFctWEtsbkdVNS16YU1TN1lHZG93ZkVWQTJkWHFpV0dINHJtTmZQa2NxWmNyNVlNeW5hOG12VHV0Z0ItdDZNczUyQW1LaldUZg?oc=5",
-      "pub": "Fri, 11 Dec 2026 06:31:41 GMT"
+      "title": "코스피 5% 빠지자… 삼전닉스 집중 매수 [주식 초고수는 지금] - 매일경제",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE03T3A3ZWpjT2xIa292SU5Odl9NWWhZNWttdkNkeDZPeEtzTXFIdHo3Q0xYWV9LbDM3NDgxX19DblRza1NQTEthZENvcXFwbjJYSEE?oc=5",
+      "pub": "Fri, 11 Dec 2026 06:48:23 GMT"
     },
     {
-      "title": "'코스피 강세론자' 노무라도 한발 후퇴…1만피→'강세 시나리오'로 - 글로벌이코노믹",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQREJWQ3JCLUN2ZDdPWjhyS0JjbWREbnkzZmljckRXS2dsQlMwWUQ5cGFUSnAyejZqT1pGb0ZvdjhicWtHT1d3UG5mWXNRc1pyOEZtdWNXbTdxN1NWTndnWHV3dmdtRzJjS0lhdEp1Uk1KVVhLU0pMOUNVdzRFanBwanduWDA?oc=5",
-      "pub": "Thu, 10 Dec 2026 05:54:41 GMT"
-    },
-    {
-      "title": "[박정식의 국내 주식시황] AI 투자에 돈줄 막히나…엔스케일 공사 중단에 코스피 '긴장' - 뉴스퀘스트",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5yWnhGMUplMXFQNG43WnFWbWpJcDEwT1hQYmVMUE81Q1NYeTc2N180MlZpWkFsT1k5WXIxQUZiaHpIQ0Nqcm5sWlBIMkVoVVVNT3Nsd2xNNTZGWEh6SnJ0Y2FqTUNCbS10RWhybkFucw?oc=5",
-      "pub": "Thu, 10 Dec 2026 23:12:00 GMT"
+      "title": "코스피 4% 급락…외인 1.6조 '팔자' vs 개미 1.8조 '사자' - 뉴스핌",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5JajhfcUR0Q2EwUDF2MHVZX1hjbFhxajBWN2hDU2F6SlI2QVFKVy1hUXlmQ0NZWnpVMVM1bC1PS3BkUGo0anE5ZHFxLTI4VUJpSUxuTEoxb2xIbUd6?oc=5",
+      "pub": "Fri, 11 Dec 2026 02:12:00 GMT"
     }
   ],
   "signal": {
