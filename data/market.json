@@ -1,70 +1,70 @@
 {
-  "updated_at": "2026년 12월 14일 18:46",
-  "updated_date": "2026-12-14",
+  "updated_at": "2026년 12월 16일 00:52",
+  "updated_date": "2026-12-16",
   "kospi": {
-    "price": 5131.24,
-    "change": 66.92,
-    "pct": 1.32,
-    "label": "소폭 강세",
-    "emoji": "📈"
+    "price": 5010.04,
+    "change": -121.2,
+    "pct": -2.36,
+    "label": "약세",
+    "emoji": "🔻"
   },
   "kosdaq": {
-    "price": 734.17,
-    "change": 26.29,
-    "pct": 3.71,
+    "price": 740.52,
+    "change": 32.64,
+    "pct": 4.61,
     "label": "강세",
     "emoji": "🚀"
   },
   "sp500": {
-    "price": 7066.17,
-    "change": 19.6,
-    "pct": 0.28
+    "price": 6957.02,
+    "change": -27.56,
+    "pct": -0.39
   },
   "nasdaq": {
-    "price": 23587.96,
-    "change": 253.66,
-    "pct": 1.09
+    "price": 23325.16,
+    "change": 16.41,
+    "pct": 0.07
   },
   "usdkrw": {
-    "price": 1326.9,
-    "change": 1.93,
-    "pct": 0.15
+    "price": 1340.25,
+    "change": 16.09,
+    "pct": 1.22
   },
   "news": [
+    {
+      "title": "지금?…맥쿼리 “코스피 5000선 매력적, 삼전 44만·닉스 360만 간다” - 문화일보",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBkRnFUcFZVdEROajd0WTQ5aXY1Yks5ZVE5bFFla1lSUkJ2NndmakJfTjRTaUlQV05MTFRGdjE3QUt3d2ZUSjJ4OWlKSlNGVjRl?oc=5",
+      "pub": "Tue, 15 Dec 2026 12:30:59 GMT"
+    },
+    {
+      "title": "\"내년 코스피 7500, 농부의 마음으로 팔지 말고 버텨라\" - 조선일보",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVXp0bE9hNTR2eHdjbHVveURnaXJzcFVaQzFmeVNURzdHZXdTVjUtWG9yOHF6aXZaTXB4Z1FFcnRaai1oci1FeFozam1Gc194b3dkNHkxMExGMWgwSm1Pd0w2YWZrRDlDUmpqSzdzWjVCWF9EbDFqWWd0QjU3d2w0SA?oc=5",
+      "pub": "Mon, 14 Dec 2026 21:02:14 GMT"
+    },
+    {
+      "title": "\"13억 계좌서 10억이 사라졌다\"…코스피 9300→5000 급락에 멍든 개미들 - 뉴시스",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBwUzF1eTVUaUJWRWcxX3dOWk5kVVoxS2hMTmttRDczQ0VrYklJT2pOOHoxN3QyQzJIVERMZnk5UUZhd19sUUQ5X1pGMkRmckpIYjI2RXVlZWgySnd0eC1QRdIBeEFVX3lxTFBFZzh5RWlQcDBNUl9xTWhXYWNIdkhoTjhoZHp1cUhSTDljazRLT0lrNlF0LTNieWpzUk15N1JUYzRWVXBEMlRQZGFqeEtXT0dKRnlXaDJVZlJSa2FSZXB1Zm15OTZDRmhWclRQZHV2VjNQOXVYRkFreg?oc=5",
+      "pub": "Tue, 15 Dec 2026 15:00:00 GMT"
+    },
     {
       "title": "11월 9% 빠진 코스피, 12월 ‘산타랠리’가 구해줄까? - 네이버페이 머니스토리",
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9CdlFVVV9VSFU1dTE4WmluNE9yaU95SFItNU1jUDNia2ZHV2tBWVVET3U1bmlDQW5QbHNqVWhPWnFoR2FVSVRsc0ZHekY3UEJTTWc?oc=5",
       "pub": "Mon, 14 Dec 2026 07:08:41 GMT"
     },
     {
-      "title": "\"1만피는 간다더니 왜 이래\"…갑자기 말 바꾼 증권가 [투자톡] - 한국경제",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Xd3FuclJjRk1xMjc0M3p2SWYzQi1iWXY4STdhT3NIMlVaTWJETmEtQTFZN2pTdm1GdmtTSml1WnliTDBmWTcycy1mVFA4NHZNOVBkcmQ2QUdIdw?oc=5",
-      "pub": "Mon, 14 Dec 2026 05:02:34 GMT"
+      "title": "코스피 급락한 달에 개미들 우르르…가계 통화 증가폭 7분의 1로 '뚝' - 이데일리",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQaUxxczdjV1BBenhhSWJYdDhhdWVHVDEtNDBIS0NZTmdBVkNvWGNQTi1HNVR5bFNVbDZ6SFgyVXdha0lpb2Z2SE1DV0FvLWRCV0tVbnNCUGgtTmFXMDVkMFNWM2llNEpMNzB6anZSMDhQQ3RJU2I5bVJBVVVNSHlRWg?oc=5",
+      "pub": "Tue, 15 Dec 2026 03:00:11 GMT"
     },
     {
       "title": "PBR 1배 미만 1626개 … 코스피 반토막 난 지금, 버핏이라면 - 매일경제",
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBZNTlad1p5N1RxaFJ0b01yQWNOcFN2WnlfOFZjRUNqdEN0bWFUM0VLX2dTWFp0bTRIVW4zVjJ2NGVkQ2F0RUQzTDRLeWNpenliNFE?oc=5",
       "pub": "Sun, 13 Dec 2026 19:30:00 GMT"
-    },
-    {
-      "title": "[개장시황] 코스피, 美 반도체주 강세에 5100선 회복 - 뉴스핌",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE11MVBkRnV3UG54TVJrRG1Tb3hpRHFEMUtNeWwwdXI2d00zYm1pZUV3aHpKem1SbW5fTEdUaVdxa2RuakFqMVRJdzFRMTNKYkJBLWZjLWpVaDQ3ZFMt?oc=5",
-      "pub": "Mon, 14 Dec 2026 00:18:00 GMT"
-    },
-    {
-      "title": "[마감] 코스피, 저가매수에 1.3% 상승… 삼전 하락 전환 - IT조선",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1Ec3Zja3kwVXJVczlSMUVTRVdiN0MwSnpIeEN4WUpIeDJ4ci0xTS1pYi1uNlFEYVVDX2tHNDdhcTBIUEZMaVczclMtdkw4TDRJeTlyV0JmbnY1VWp5cTF6aVpOVS0zLVhlVXh5SG1sb2rSAXRBVV95cUxOb2hicG5odW81a3BlM0RVelpveVRvT3NkS3RMMjlVUWxRZGoxb3BaRkZqT2dmVjJiYWxaRlRORW1sOUFIUHNjRU1lS25VN1N5VEdUUC1JUVZfVm5ReUtNSW9DZjcyRmdEWnA0Y29UR29hdnhtaQ?oc=5",
-      "pub": "Mon, 14 Dec 2026 07:02:42 GMT"
-    },
-    {
-      "title": "[오전시황] 코스피 5100선 회복…항공·보안株 '급등' - 한국경제",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1rT3pBclFvNUN5OWVOOG5HZ2N0Mk00THlwTUotUDFXVWdNTXZhWUUxOFVXNUQ5MEVORVZWdFhjazZLQlZwTFJpdWUxRFBIRHdNTjJBY0pFU1NMZw?oc=5",
-      "pub": "Mon, 14 Dec 2026 02:13:00 GMT"
     }
   ],
   "signal": {
     "text": "오늘 시장은 강세입니다. 추격 매수보다 보유 전략이 유리할 수 있어요.",
     "type": "positive"
   },
-  "one_liner": "코스피 📈 소폭 강세 · 코스닥 🚀 강세"
+  "one_liner": "코스피 🔻 약세 · 코스닥 🚀 강세"
 }
