@@ -1,70 +1,70 @@
 {
-  "updated_at": "2026년 12월 16일 00:52",
+  "updated_at": "2026년 12월 16일 18:39",
   "updated_date": "2026-12-16",
   "kospi": {
-    "price": 5010.04,
-    "change": -121.2,
-    "pct": -2.36,
-    "label": "약세",
-    "emoji": "🔻"
+    "price": 5039.69,
+    "change": 29.65,
+    "pct": 0.59,
+    "label": "소폭 강세",
+    "emoji": "📈"
   },
   "kosdaq": {
-    "price": 740.52,
-    "change": 32.64,
-    "pct": 4.61,
-    "label": "강세",
-    "emoji": "🚀"
+    "price": 732.52,
+    "change": -8.0,
+    "pct": -1.08,
+    "label": "소폭 약세",
+    "emoji": "📉"
   },
   "sp500": {
-    "price": 6957.02,
-    "change": -27.56,
-    "pct": -0.39
+    "price": 6893.46,
+    "change": -91.12,
+    "pct": -1.3
   },
   "nasdaq": {
-    "price": 23325.16,
-    "change": 16.41,
-    "pct": 0.07
+    "price": 23106.43,
+    "change": -202.32,
+    "pct": -0.87
   },
   "usdkrw": {
-    "price": 1340.25,
-    "change": 16.09,
-    "pct": 1.22
+    "price": 1356.62,
+    "change": 16.6,
+    "pct": 1.24
   },
   "news": [
     {
-      "title": "지금?…맥쿼리 “코스피 5000선 매력적, 삼전 44만·닉스 360만 간다” - 문화일보",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBkRnFUcFZVdEROajd0WTQ5aXY1Yks5ZVE5bFFla1lSUkJ2NndmakJfTjRTaUlQV05MTFRGdjE3QUt3d2ZUSjJ4OWlKSlNGVjRl?oc=5",
-      "pub": "Tue, 15 Dec 2026 12:30:59 GMT"
+      "title": "문남중 “내년 상반기 증시 우상향… 한국 증시 낙폭 과도” - 천지일보",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxZE16eGdoWjhYeFh5N2I1dTBEc19HbGZCWDNCV0ZCRWR3T2NRQ1dpY21rSDdJaTA3MVoyNlhaMFRpTm9CWGs5Xy1VS3V1Y3lnSkFNeVVnV05HV1FXZUw4RFhxX05LUFdNcUE?oc=5",
+      "pub": "Wed, 16 Dec 2026 00:51:10 GMT"
     },
     {
-      "title": "\"내년 코스피 7500, 농부의 마음으로 팔지 말고 버텨라\" - 조선일보",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVXp0bE9hNTR2eHdjbHVveURnaXJzcFVaQzFmeVNURzdHZXdTVjUtWG9yOHF6aXZaTXB4Z1FFcnRaai1oci1FeFozam1Gc194b3dkNHkxMExGMWgwSm1Pd0w2YWZrRDlDUmpqSzdzWjVCWF9EbDFqWWd0QjU3d2w0SA?oc=5",
-      "pub": "Mon, 14 Dec 2026 21:02:14 GMT"
+      "title": "“반도체만 믿고 가도 될까”…증권가가 추천하는 내년 투자 포트폴리오는? - 매일경제 마켓",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xd3JZVEIxQm9IWjgySkt4R0V2dTE4eTd4SHN3emxWNnliZ0paSGljNS1QMVZEMHlQcnB6VXNFVE9sbnBiMjlMLW16UGZaelRiUFE?oc=5",
+      "pub": "Wed, 16 Dec 2026 04:32:50 GMT"
     },
     {
-      "title": "\"13억 계좌서 10억이 사라졌다\"…코스피 9300→5000 급락에 멍든 개미들 - 뉴시스",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBwUzF1eTVUaUJWRWcxX3dOWk5kVVoxS2hMTmttRDczQ0VrYklJT2pOOHoxN3QyQzJIVERMZnk5UUZhd19sUUQ5X1pGMkRmckpIYjI2RXVlZWgySnd0eC1QRdIBeEFVX3lxTFBFZzh5RWlQcDBNUl9xTWhXYWNIdkhoTjhoZHp1cUhSTDljazRLT0lrNlF0LTNieWpzUk15N1JUYzRWVXBEMlRQZGFqeEtXT0dKRnlXaDJVZlJSa2FSZXB1Zm15OTZDRmhWclRQZHV2VjNQOXVYRkFreg?oc=5",
-      "pub": "Tue, 15 Dec 2026 15:00:00 GMT"
+      "title": "흑자기업 상폐 구제·전자주총 의무화…새해 달라지는 증시제도 [분석+] - 한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xTU1mWEMzdVVyenN4ZmdQc1FmS2Q3NEcteWJXUFV0VG9PN3dNQXpieURxd25UOE9FVDB0UTVsdl9oRU9IWUlhNEFpblMwSDUzMW1yMEYwRF9JZw?oc=5",
+      "pub": "Tue, 15 Dec 2026 23:00:03 GMT"
     },
     {
-      "title": "11월 9% 빠진 코스피, 12월 ‘산타랠리’가 구해줄까? - 네이버페이 머니스토리",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9CdlFVVV9VSFU1dTE4WmluNE9yaU95SFItNU1jUDNia2ZHV2tBWVVET3U1bmlDQW5QbHNqVWhPWnFoR2FVSVRsc0ZHekY3UEJTTWc?oc=5",
-      "pub": "Mon, 14 Dec 2026 07:08:41 GMT"
+      "title": "한국 증시에 ‘불안’… 한국인 미 주식 투자 ‘삼매경’ - 미주한국일보",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5iN2lFZWFPWV84STdKRnRPcGlWd3Y5V3J3Y1NFaWRaUE5IT3lnWFpRMTJTajQ5ckFHWnJWNFVrT1U4WEszazlEU0F3NEtuTlA5LTdXWG5n?oc=5",
+      "pub": "Tue, 15 Dec 2026 14:41:41 GMT"
     },
     {
-      "title": "코스피 급락한 달에 개미들 우르르…가계 통화 증가폭 7분의 1로 '뚝' - 이데일리",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQaUxxczdjV1BBenhhSWJYdDhhdWVHVDEtNDBIS0NZTmdBVkNvWGNQTi1HNVR5bFNVbDZ6SFgyVXdha0lpb2Z2SE1DV0FvLWRCV0tVbnNCUGgtTmFXMDVkMFNWM2llNEpMNzB6anZSMDhQQ3RJU2I5bVJBVVVNSHlRWg?oc=5",
-      "pub": "Tue, 15 Dec 2026 03:00:11 GMT"
+      "title": "외국인보다 무서운 '매수 실종'…韓 증시 반등 발목 잡는 세 가지 - 조세일보",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAxSHRqYTdIdmNRbEp0VnlKbVhwYjE5LW1IbkFTQm9YdDdramlMQThWdjdtRG5xMHJ1UjRhXzgwQzNraDBTeGV3S2xiQWFuRU5hcnE5cW5kMnhIdnEwQm9r?oc=5",
+      "pub": "Wed, 16 Dec 2026 01:09:33 GMT"
     },
     {
-      "title": "PBR 1배 미만 1626개 … 코스피 반토막 난 지금, 버핏이라면 - 매일경제",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBZNTlad1p5N1RxaFJ0b01yQWNOcFN2WnlfOFZjRUNqdEN0bWFUM0VLX2dTWFp0bTRIVW4zVjJ2NGVkQ2F0RUQzTDRLeWNpenliNFE?oc=5",
-      "pub": "Sun, 13 Dec 2026 19:30:00 GMT"
+      "title": "미국 증시 하락에 코스피 5000선 무너지나 '장중 복원력에 기대도' - 베이비타임즈",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB0ZXZIUGgzbzRRYWhXTEd2ZGlpYzlmMkdzN01za1JBV0RGZWJPZGFBMWowVS11UWhZY3M4OXN3SkQ3VmpjS0tHczZoVWhpQV9HNFpWR1U2Wi1Kb19mYmZhTndXQmMzMGprY254aA?oc=5",
+      "pub": "Tue, 15 Dec 2026 23:47:21 GMT"
     }
   ],
   "signal": {
-    "text": "오늘 시장은 강세입니다. 추격 매수보다 보유 전략이 유리할 수 있어요.",
-    "type": "positive"
+    "text": "소폭 하락권. 패닉셀보다 분할 매수 기회를 살펴보세요.",
+    "type": "neutral"
   },
-  "one_liner": "코스피 🔻 약세 · 코스닥 🚀 강세"
+  "one_liner": "코스피 📈 소폭 강세 · 코스닥 📉 소폭 약세"
 }
