@@ -1,70 +1,70 @@
 {
-  "updated_at": "2026년 12월 16일 18:39",
-  "updated_date": "2026-12-16",
+  "updated_at": "2026년 12월 17일 10:59",
+  "updated_date": "2026-12-17",
   "kospi": {
-    "price": 5039.69,
-    "change": 29.65,
-    "pct": 0.59,
+    "price": 5141.99,
+    "change": 102.3,
+    "pct": 2.03,
+    "label": "강세",
+    "emoji": "🚀"
+  },
+  "kosdaq": {
+    "price": 740.83,
+    "change": 8.31,
+    "pct": 1.13,
     "label": "소폭 강세",
     "emoji": "📈"
   },
-  "kosdaq": {
-    "price": 732.52,
-    "change": -8.0,
-    "pct": -1.08,
-    "label": "소폭 약세",
-    "emoji": "📉"
-  },
   "sp500": {
-    "price": 6893.46,
-    "change": -91.12,
-    "pct": -1.3
+    "price": 6974.08,
+    "change": -10.5,
+    "pct": -0.15
   },
   "nasdaq": {
-    "price": 23106.43,
-    "change": -202.32,
-    "pct": -0.87
+    "price": 23448.5,
+    "change": 342.07,
+    "pct": 1.48
   },
   "usdkrw": {
-    "price": 1356.62,
-    "change": 16.6,
-    "pct": 1.24
+    "price": 1351.72,
+    "change": -2.88,
+    "pct": -0.21
   },
   "news": [
     {
-      "title": "문남중 “내년 상반기 증시 우상향… 한국 증시 낙폭 과도” - 천지일보",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxZE16eGdoWjhYeFh5N2I1dTBEc19HbGZCWDNCV0ZCRWR3T2NRQ1dpY21rSDdJaTA3MVoyNlhaMFRpTm9CWGs5Xy1VS3V1Y3lnSkFNeVVnV05HV1FXZUw4RFhxX05LUFdNcUE?oc=5",
-      "pub": "Wed, 16 Dec 2026 00:51:10 GMT"
+      "title": "지금?…맥쿼리 “코스피 5000선 매력적, 삼전 44만·닉스 360만 간다” - 문화일보",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBkRnFUcFZVdEROajd0WTQ5aXY1Yks5ZVE5bFFla1lSUkJ2NndmakJfTjRTaUlQV05MTFRGdjE3QUt3d2ZUSjJ4OWlKSlNGVjRl?oc=5",
+      "pub": "Tue, 15 Dec 2026 12:30:59 GMT"
     },
     {
-      "title": "“반도체만 믿고 가도 될까”…증권가가 추천하는 내년 투자 포트폴리오는? - 매일경제 마켓",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xd3JZVEIxQm9IWjgySkt4R0V2dTE4eTd4SHN3emxWNnliZ0paSGljNS1QMVZEMHlQcnB6VXNFVE9sbnBiMjlMLW16UGZaelRiUFE?oc=5",
-      "pub": "Wed, 16 Dec 2026 04:32:50 GMT"
+      "title": "떨어질 땐 ‘팍팍’, 오를 땐 ‘찔끔’…코스피 반등장에도 속터지는 개미들 - 매일경제 마켓",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE55SXZ3dlRXaHduVlFhSnlqNFdvU0J6TC1uTXVQLVlqbGNyTFIyb2FBM0lHOVNyTXNDbVE2ZGQ2S3cyaWt0bG16aFJOSGtQQWJXaFE?oc=5",
+      "pub": "Wed, 16 Dec 2026 23:29:39 GMT"
     },
     {
-      "title": "흑자기업 상폐 구제·전자주총 의무화…새해 달라지는 증시제도 [분석+] - 한국경제",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xTU1mWEMzdVVyenN4ZmdQc1FmS2Q3NEcteWJXUFV0VG9PN3dNQXpieURxd25UOE9FVDB0UTVsdl9oRU9IWUlhNEFpblMwSDUzMW1yMEYwRF9JZw?oc=5",
-      "pub": "Tue, 15 Dec 2026 23:00:03 GMT"
+      "title": "\"코스피 PBR 0.85배 '역대급 저평가'…5~10% 더 빠지면 1997년 IMF 수준\" - 뉴시스",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE81XzZWaWFMamF0YUctRnl3aGxNRVYyMjk4c1QwTnZOMTAzZDg5UVhETXVlVFBIcFFKbUc2S2ZOYXNDYnpsbW9ZSFNXZWJCM2R2bmpoZl9ldGJkdWJ5ZTIwStIBeEFVX3lxTE1KNEhfeFRFS3d1dkxFalZjcHdhSGtLc1IzRWVYQnJkRGFHSHNORG1kblZvX0tJSHgyMDB1RDR3MFg5SERRYWZZbFQ3eVhXMWlVMzBURmlkSHowRUVEX1F3ZU9IN0QtR1E1WDFkcHk1YkRSNUlONFNSWQ?oc=5",
+      "pub": "Wed, 16 Dec 2026 15:00:00 GMT"
     },
     {
-      "title": "한국 증시에 ‘불안’… 한국인 미 주식 투자 ‘삼매경’ - 미주한국일보",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5iN2lFZWFPWV84STdKRnRPcGlWd3Y5V3J3Y1NFaWRaUE5IT3lnWFpRMTJTajQ5ckFHWnJWNFVrT1U4WEszazlEU0F3NEtuTlA5LTdXWG5n?oc=5",
-      "pub": "Tue, 15 Dec 2026 14:41:41 GMT"
+      "title": "토스증권 “내년 코스피, 하반기 반등...올해 고점 넘기는 어려워” - 스트레이트뉴스",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBKbW9hU213eDlSdkREM05YYWhfeER2Q2d4WVVwX1VsVWRDM2tLVkwzc0tNOVlHY0FMTWJIM2hiUW9nMHN5RGQ4N0k1TE1rOWFxMWI4Wm9fUHRLbEc3bEk4SXVHRld6UEVqZkFIdk5MLWZycHPSAXdBVV95cUxOcU43MFpJYnQ2QnlueWZjX192ck1NUW05anZ0Tl9aeGdCZWpTcUl4QkotdGc2TVZKMzlDZ012eWNGWDlsX3hXT1dvV0NOcllBUFdtLXN1Q0NZRGhISVByZ0lMTVdCZnpYQnRIUjVUWXZBUk9hUUQwTQ?oc=5",
+      "pub": "Wed, 16 Dec 2026 02:27:03 GMT"
     },
     {
-      "title": "외국인보다 무서운 '매수 실종'…韓 증시 반등 발목 잡는 세 가지 - 조세일보",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAxSHRqYTdIdmNRbEp0VnlKbVhwYjE5LW1IbkFTQm9YdDdramlMQThWdjdtRG5xMHJ1UjRhXzgwQzNraDBTeGV3S2xiQWFuRU5hcnE5cW5kMnhIdnEwQm9r?oc=5",
-      "pub": "Wed, 16 Dec 2026 01:09:33 GMT"
+      "title": "이광수 “한국 증시 성장통 겪는 변곡점… 회복 시 코스피 80% 이상 상승” - 천지일보",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBORXRTUTV2b2pVN1dBYUlrMW9fWldDcGtIX3NDVEV2UDJDdzlUekhyZXRYRDR6LXpOM2t3TlZhY2lxWlVJdXlEZmJqbEd3NnBUUURLWFI0UkM1TGFyRlNWSU5EclB1MVZ6bFE?oc=5",
+      "pub": "Thu, 17 Dec 2026 00:54:12 GMT"
     },
     {
-      "title": "미국 증시 하락에 코스피 5000선 무너지나 '장중 복원력에 기대도' - 베이비타임즈",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB0ZXZIUGgzbzRRYWhXTEd2ZGlpYzlmMkdzN01za1JBV0RGZWJPZGFBMWowVS11UWhZY3M4OXN3SkQ3VmpjS0tHczZoVWhpQV9HNFpWR1U2Wi1Kb19mYmZhTndXQmMzMGprY254aA?oc=5",
-      "pub": "Tue, 15 Dec 2026 23:47:21 GMT"
+      "title": "\"13억 계좌서 10억 사라졌다\"…'신기루 코스피' 충격에 앓아누운 개미들 - 파이낸셜뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE42M0l0OHE3V1doa2NwV2tZcHZzRVFFSVVzT0hMTS03anNqelBuOVhZTGdBV2NDWGt1bUFxWU5QRTFrX1F3di14RDFrcV8zZHVsN2pUMU5jLUpoZw?oc=5",
+      "pub": "Wed, 16 Dec 2026 01:30:57 GMT"
     }
   ],
   "signal": {
-    "text": "소폭 하락권. 패닉셀보다 분할 매수 기회를 살펴보세요.",
-    "type": "neutral"
+    "text": "오늘 시장은 강세입니다. 추격 매수보다 보유 전략이 유리할 수 있어요.",
+    "type": "positive"
   },
-  "one_liner": "코스피 📈 소폭 강세 · 코스닥 📉 소폭 약세"
+  "one_liner": "코스피 🚀 강세 · 코스닥 📈 소폭 강세"
 }
