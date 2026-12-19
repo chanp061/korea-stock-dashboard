@@ -1,34 +1,34 @@
 {
-  "updated_at": "2026년 12월 18일 10:06",
-  "updated_date": "2026-12-18",
+  "updated_at": "2026년 12월 19일 09:57",
+  "updated_date": "2026-12-19",
   "kospi": {
-    "price": 5199.72,
-    "change": 46.06,
-    "pct": 0.89,
+    "price": 5150.48,
+    "change": -3.18,
+    "pct": -0.06,
+    "label": "보합",
+    "emoji": "➡️"
+  },
+  "kosdaq": {
+    "price": 746.92,
+    "change": 3.46,
+    "pct": 0.47,
     "label": "소폭 강세",
     "emoji": "📈"
   },
-  "kosdaq": {
-    "price": 756.27,
-    "change": 12.81,
-    "pct": 1.72,
-    "label": "강세",
-    "emoji": "🚀"
-  },
   "sp500": {
-    "price": 7196.6,
-    "change": 222.52,
-    "pct": 3.19
+    "price": 7301.33,
+    "change": 104.73,
+    "pct": 1.46
   },
   "nasdaq": {
-    "price": 24420.18,
-    "change": 971.68,
-    "pct": 4.14
+    "price": 24888.18,
+    "change": 468.0,
+    "pct": 1.92
   },
   "usdkrw": {
-    "price": 1339.98,
-    "change": 0.12,
-    "pct": 0.01
+    "price": 1344.02,
+    "change": 4.16,
+    "pct": 0.31
   },
   "news": [
     {
@@ -37,34 +37,34 @@
       "pub": "Tue, 15 Dec 2026 12:30:59 GMT"
     },
     {
+      "title": "[개장] 코스피 상승 전환… 美 반도체 회복 기대감 - IT조선",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1MVXNRX3JadWZaaUVfbmtwdWtsMXhUVzZ2bHVIYkN6SHc3MGNrN3JqUTNNc1BibkpjaXI5SWFrZUlkdl9QZWUxOFA5Y3dsZ0t4Q3ZRaGhHZWQwdVVWNzY5Q3kyYndBS0VfakhVWXdob1_SAXRBVV95cUxOMDBsV2hLYTZUSXMwU1dsYjB4dUkwdlVaSWJTR08xWkNzMUpoQzdJdWFWQ1JHWDZjNVFfempGazhoVHhPeVVyVFoxRlFEdXR1czVCX1dIOVk3TDRELXJUaFlVbWtIR2R5NG84cjU5YjgtS1pSeA?oc=5",
+      "pub": "Fri, 18 Dec 2026 01:23:00 GMT"
+    },
+    {
       "title": "코스피 반등 이어지나…1400억달러 주식 매수 수요 주목 - 마켓인",
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5sZzl0NFBjdTFzaDZqRXVlTXdNaHhRQWdVbHA5TFJZOWhtN3dNa2hlR0wtQkVQVEhwZFlyakxkTG91MnhQYi1FdklrMjNhQzBQSXUzSUFqUHNIbkdiNDkzZEhuZW8xbDlQeDFSTng5Vk1nTGM?oc=5",
       "pub": "Thu, 17 Dec 2026 22:57:48 GMT"
     },
     {
-      "title": "코스피, 간신히 반등해 5,000선 사수…코스닥 1% 하락(종합) - 연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16NU5IZFIwUkljN28xcElRWkYyX3pBelBfdFRybW5ROHVYSlpJNHZiWDdzMUx2UGhwbUpNUDVDZ1JhYjdWXzBISjRPd2JQZVBGUFVqbXlqenItcFnSAWBBVV95cUxNa1Z5eHRqdmw5S1FaZzQ4Q0JIV042cFJPUmdhNGxtcnVVTEY1b2xBNHdOM0tqbGtSZHR0Q3pYV2pRMWxwWHlLMFpEZGpudkdwLXlHbGlEd1hnUmZRVGxpY3Y?oc=5",
-      "pub": "Wed, 16 Dec 2026 07:02:00 GMT"
-    },
-    {
       "title": "코스피 회복에도 내 주식은 제자리…반대매매 현명하게 대응하려면 - 아시아경제",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBYRTVDcUZkLXN2SUsxekJsS2NGc2xESW9PNmZYeFdCLVIyZEJ6SHVaRERUTHZ1dzdlRnNGSVdKaEs4WmxLMXByQkw5RTRUZ2pWLTZXd3daVE54UmxaTjRxOA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBkWlVwQUZ3OWY2RTF2NW85SjctX243UUFzcFBtZUVDdzIxcHp5RFdmN0QxX2g2YUpCM0ZHLW9jQzhDV25NdG82em93bzJGNEpGR1czanVTOERhZ2NnbkU0aldR?oc=5",
       "pub": "Fri, 18 Dec 2026 00:27:00 GMT"
     },
     {
-      "title": "코스피 ‘폭풍 매수’ 나선 연기금… 성과는 '씁쓸' - IT조선",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9RZjRiZHVyWElwRC1GdzE5NTc1cldjUHVidEgxdGl4aTFQUFkyUHFaMFVhc0E1S20zUlhiZlhrS3IwNlFuc1pqRzh0UFo5b3BjMjk2WWc4UjZZTmozMmE4bldOTEFoLW90dE44VWRSeHDSAXRBVV95cUxOemtsQ2h2cklVUHNtYXAxenoxRmlyVFNSbFZGWGROeW1GNTFqclpISGpjTDVxWVlpbXV0cDk1SUFMNEFyTDZpRTdsekVESE1CelFhWFRpVzkwNHNGc3lLVy1iUXJuX0JvQ21PeUxzWGtuWDhfSQ?oc=5",
-      "pub": "Thu, 17 Dec 2026 06:27:38 GMT"
+      "title": "“‘외국인 산타’ 안 오나요”… 코스피의 차가운 연말 - 세계일보",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1zV0V1dVgzQ2JkTEk0RnpwSmJrZVZMclNfeV95R0hRbGxfRS02a0ZrcFNPdDU0VDUzS3Q2bmF0NjJ2NWxvckl1Q3FoSEZzXzZsSTR0ckV4Z0Y?oc=5",
+      "pub": "Fri, 18 Dec 2026 06:19:56 GMT"
     },
     {
-      "title": "[모닝 리포트] \"美 반도체 랠리…코스피 상승 출발 전망\" - 뉴스핌",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE95MTA2OEtNaE95M1RWYU1IQnZxZWtRT2dhNndTcE9MbnVjN1IwUmw1NlhlNlFXNmpFZVh0ZlJqN0trMTJ2UndHa05aQUhMZjhuWV9maGxodGRfY2hE?oc=5",
-      "pub": "Thu, 17 Dec 2026 23:27:00 GMT"
+      "title": "마이크론 실적에 나스닥 4.1% 급등...코스피 상승에도 외국인 국내 주식 순매도 : 일반 - 크리스천투데이",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1aWkcxNlotcXQtNk9yTEhWZnBYUzRnSXp1QXhxdkIxOEN3QW1tQkNOS3Y4OGJ5eXFPVmJ0bFZQamh0WF9TekE5b0N0WDF0V0hWNGd1YkV0Yw?oc=5",
+      "pub": "Fri, 18 Dec 2026 01:39:08 GMT"
     }
   ],
   "signal": {
-    "text": "오늘 시장은 강세입니다. 추격 매수보다 보유 전략이 유리할 수 있어요.",
-    "type": "positive"
+    "text": "소폭 상승권. 뚜렷한 방향성보다 관망이 적절합니다.",
+    "type": "neutral"
   },
-  "one_liner": "코스피 📈 소폭 강세 · 코스닥 🚀 강세"
+  "one_liner": "코스피 ➡️ 보합 · 코스닥 📈 소폭 강세"
 }
