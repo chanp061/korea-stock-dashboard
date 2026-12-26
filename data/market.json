@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026년 12월 25일 10:59",
-  "updated_date": "2026-12-25",
+  "updated_at": "2026년 12월 26일 10:55",
+  "updated_date": "2026-12-26",
   "kospi": {
     "price": 5246.43,
     "change": 22.99,
@@ -26,25 +26,15 @@
     "pct": 0.63
   },
   "usdkrw": {
-    "price": 1333.06,
-    "change": 0.08,
-    "pct": 0.01
+    "price": 1332.78,
+    "change": -0.2,
+    "pct": -0.02
   },
   "news": [
     {
-      "title": "13일 연속 팔던 외인 \"K주식 줍줍\" 돌변...코스피 2% 반등 - 머니투데이",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9pbjVFRkZQYTFncnlKaHRBcXRfUmUwTjhaOW9sT19haDRrNWg5ekdJWE8yRmZmNmYza0I1bkt4TGhHRlVWdnlrLV9VOGdYLUsySnkyMkdaV3V6aFhsMG9OVjgtMTRRczZz0gFuQVVfeXFMUHZic3dKN0lzU3NsWk9QQnF0YzBzcFhSTUd2NlVKaWVnUEJfcWFrcnJoeHJpdENkWUpzc1ppY0pYR2ZfblNmMkFaQTdMcDlJdXVxLVJRR0NOdUl1OVgzU0pONUFGeHhhWjdMMHpPRUE?oc=5",
-      "pub": "Thu, 24 Dec 2026 05:22:32 GMT"
-    },
-    {
-      "title": "“코스피 1만 간다던 월가의 변심”…외국계 증권사 내년 전망 보니 - 매일경제 마켓",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE96TWpnbHROQ1ByT205UW5KTVY5N3NJNHdkUGZKNDRDS3FualB0aU1CSUY2eVZxbGZmYXpJdzMyeXFmM29CVHRfbDVIM2wyV0xoWlE?oc=5",
-      "pub": "Fri, 25 Dec 2026 00:46:13 GMT"
-    },
-    {
-      "title": "[코스피·코스닥 전 거래일(24일) 주요공시] - 연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWVHZFVVpHeXNOVzhNWVowRTBLWkRqNWlpeG9NWDJXTTZ5R29FRHEzX1U2aTlnT3BmVHZ3OFp0UHEtVXVaOXYtejRjTmVta0wxeUItc0lQMmt6ZzTSAWBBVV95cUxNTVUyWXJ3bEtWVDBVOTBoa1Vadzl4UkV5QUxzV01tUVE5bE10dmdCMThPN3dQTUVjLVgweU5UOGItUW9obzVQMEZNMWVwTzV1OUFndU5PQy1FY25vUmdmblo?oc=5",
-      "pub": "Thu, 24 Dec 2026 21:05:00 GMT"
+      "title": "코스피 외국인 비중 8개월 만에 최저…외국인 매도 릴레이 - 연합뉴스TV",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5NQmg1M052WFhyZGtyRkdaRGpkMGk1R3BlT0JXX3E1bTl5SlNlS1RtMFRCbERsWVBDeWRIbkpEd1U3U1V0SnMyZnJFWE52RE9EU2piRWtNaWdpNDBocjdZcWVhSDBiTkE?oc=5",
+      "pub": "Sat, 26 Dec 2026 01:21:00 GMT"
     },
     {
       "title": "[개장] 코스피 이틀째 상승… 美中 무역휴전 연장 효과 - IT조선",
@@ -52,14 +42,24 @@
       "pub": "Thu, 24 Dec 2026 00:29:21 GMT"
     },
     {
-      "title": "코스피 추락에도 “이렇게 잘 벌 줄이야”…이자·수수료 장사로만 ‘25조’ 대박 났다는데 - 서울경제",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9JdFVCN0w5RWdZR1dQdmpmYUxvYllxdFliVE1VbThqQzQ1THczYWxEcUc0dktGMUdReEtuc3lPbFNUVDFYLU82V3FGVVhOR2g0V0HSAVNBVV95cUxNTWhXMGlWNDBaMmI4SFpIQmQxUEE0aEtPd2ViT3pQU29UYjJCeTlvbXRnaWRoejdOc3UxVDdFQklvSkJnUml1NTlETTZDWThkaGR3dw?oc=5",
-      "pub": "Thu, 24 Dec 2026 10:32:19 GMT"
+      "title": "코스피 5000선 내려앉았는데…'큰손' 국민연금, 내년 국내 주식 투자 범위는 - 아시아경제",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5rS2hoRS1IdEpJVGFmWnpwT0dkbHZOTUhCWGFaeWItenJGTmt0c1E5N2FfbFFuMjJheTZKTWFuQThDbW9wTkhobnhmUHRlYjQzZnkwMHExOVVRTEo1MlF0NzRn?oc=5",
+      "pub": "Fri, 25 Dec 2026 01:24:04 GMT"
     },
     {
-      "title": "외국인, 코스피 팔고 日 주식 쓸어담아…13년 만에 최대 매수 - 아주경제",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1lWXAtLU0wOXhnOEJVMUNGX2hSX2FCQ01MR2ZVQkszd3VnelpXNDRMOUZNX0pxV0kzeHRRZFgzcTA1S21XMXl5TGpZZG1fa0FEamU3em9XbVZiQQ?oc=5",
-      "pub": "Thu, 24 Dec 2026 04:47:23 GMT"
+      "title": "“코스피 1만 간다던 월가의 변심”…외국계 증권사 내년 전망 보니 - 매일경제 마켓",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE96TWpnbHROQ1ByT205UW5KTVY5N3NJNHdkUGZKNDRDS3FualB0aU1CSUY2eVZxbGZmYXpJdzMyeXFmM29CVHRfbDVIM2wyV0xoWlE?oc=5",
+      "pub": "Fri, 25 Dec 2026 00:46:13 GMT"
+    },
+    {
+      "title": "존리 \"코스피 5만 못 갈 이유 없다\"…노후 준비하려면 주식 '장기 투자' - 뉴시스",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBOQXE1RjQ4dG1nTzhCaElPQVYxWnFCblV5RWdUb1QyTHBwR1dWN2JIdk1BXzRsQnNPNnRTZ1pGMzdvQkhqWlMwaENLd19FbHNJT0NlZ1dnak5vendpTGItdNIBeEFVX3lxTE9lTHBmb2owTHdvSExEeDhJTlNVTncyV2pyQXgtUVNaaTZmWFh4aDhsTHVDZ1ZyTTVYV3QxR0hPX0JxUmxvVmlnNmhXZUtuSm9TR3cwR1R6ZWlKMWlJVWkxQjc1WENlaFphSHdTZDZZR184WWNhS0puag?oc=5",
+      "pub": "Fri, 25 Dec 2026 15:00:00 GMT"
+    },
+    {
+      "title": "\"본전만 되면 다시는 안 봅니다\"··· 코스피 7000선에 산 투자자를 위한 대답 - Daum",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5uOVFsemM5N3lXQnRTNngzQ0M3TFdLOFRobTd1SXZEeGt5S2NSQmI0MGpzalIwc0gwTE5Od1NWVVVObXk1aUE?oc=5",
+      "pub": "Thu, 24 Dec 2026 04:56:47 GMT"
     }
   ],
   "signal": {
