@@ -1,70 +1,70 @@
 {
-  "updated_at": "2026년 12월 28일 10:50",
-  "updated_date": "2026-12-28",
+  "updated_at": "2026년 12월 29일 13:04",
+  "updated_date": "2026-12-29",
   "kospi": {
-    "price": 5178.43,
-    "change": -68.0,
-    "pct": -1.3,
-    "label": "소폭 약세",
-    "emoji": "📉"
+    "price": 5230.28,
+    "change": 91.19,
+    "pct": 1.77,
+    "label": "강세",
+    "emoji": "🚀"
   },
   "kosdaq": {
-    "price": 739.79,
-    "change": 2.56,
-    "pct": 0.35,
-    "label": "소폭 강세",
-    "emoji": "📈"
+    "price": 755.36,
+    "change": 17.66,
+    "pct": 2.39,
+    "label": "강세",
+    "emoji": "🚀"
   },
   "sp500": {
-    "price": 7430.93,
-    "change": 52.49,
-    "pct": 0.71
+    "price": 7418.97,
+    "change": -11.96,
+    "pct": -0.16
   },
   "nasdaq": {
-    "price": 25187.15,
-    "change": 158.15,
-    "pct": 0.63
+    "price": 25090.63,
+    "change": -96.52,
+    "pct": -0.38
   },
   "usdkrw": {
-    "price": 1337.99,
-    "change": 5.21,
-    "pct": 0.39
+    "price": 1333.28,
+    "change": -4.95,
+    "pct": -0.37
   },
   "news": [
+    {
+      "title": "코스피 7764까지 올라야 개미 본전...고점에 물려 29조원 손실 추정 - 조선일보",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSzRnQXA5UWZtUGhmelYtNWYxTTRuUVFXUldsZjdZZXd6M1g1MG1LN01mblVyNWx5dXgyTk9ZNVAwcmlTQmZjRXZEX1dmQU9DVHVGQkYwTHR6cC10b1docEI1akgwOTJtcHJYc0tWcGs4Mm1Yb1N5SW10MTNjX1hIbQ?oc=5",
+      "pub": "Mon, 28 Dec 2026 23:22:00 GMT"
+    },
     {
       "title": "“새해에는 제발 돌아와라”…코스피 외국인 비중 8개월 만에 최저 - 매일경제",
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5JajFVWmswWmR5NUl5V3QzTkJBa2N5UU1hTDhLSWRNOVV1MWdHZnpPcWpwbWhWOWdhdzB1aXNSWGdrV0RZbC1EUDNoTkU5eUxFWXc?oc=5",
       "pub": "Sat, 26 Dec 2026 01:27:08 GMT"
     },
     {
-      "title": "코스피 배당락에 1%대 하락 전망…“5100선 분할 매수 기회” - 이데일리",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRjZOUWpqM1BaWnJPZzRvT0V1V1pEYVp0eFQyS19MN1F6QjQzZS1welpmbG84VE44UURUX3NYYWxyckZjSWo4cnpKenhVLVhRaVdXQklOdE9vb1RLNlBQYTIybkZqMlJkaFlDNXVOS2F0eE1rVjk5QjdNNjZXZHdXXw?oc=5",
-      "pub": "Sun, 27 Dec 2026 23:13:39 GMT"
+      "title": "얼어붙은 내 주식에 언제 볕 들까…리더스인덱스, “코스피 7764까지 올라야 본전” - 경향신문",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9wczBpUkx4RkItYll1QzBrWmFwTjJabFlsT09wTWVVc1VDbVdGY3RtRkJNb0tDazZWU1UzMXlFejc3NnFIN1RraGVVWWtLQWhOWFdGaWRtMzNFZ9IBX0FVX3lxTE5ZQ3ZaR3g2bFVUZEFJWGZhMFNYSzRSUDVTUGxZZ3NnNE9tSC1kbWpwQ3ZaSEFWOER3N3NnZmR6R1Vhc3dIelJtSXNvTDU2X0dOS3FaZUh5SnhrdVZwU19B?oc=5",
+      "pub": "Mon, 28 Dec 2026 22:27:00 GMT"
     },
     {
-      "title": "현대차證, 내년 코스피 목표치 9000→7500 하향…“외국인 2분기부터 돌아올 것” - Chosunbiz",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOLUU5Nl9UVU1OczNPb2h0VDk3NFU2UHZtcmVtcHF2UkMwYTRUOVExemRSUldjY19naHBRMkJycTBScHlaT2lqbExrd3lsMXlZWDlkT2Q3bXZQQWZKLTN5OFF4dUhzRkNxeV84OHhpS0FnR0tPcHd0VWFQSlFFZC1CXzNqTGxXX1Fp0gGcAUFVX3lxTFBsVi1aODJ6bTVJMDg2R2NOb2Q3UXpsYXl4RU5sZEJqTFVYLUpzQllrbTg4cjlvS2diOW5aZTI2cjdvWkNVVHpVUDdIU1BqMFNudl83emQ5Tnlqb1IxdmdJXzJ3VEhfdUJ4c1hRN0RJeXBNQl9iYVZqODlVNXgyS0M1azR4c1ItTFlVc2pVeXFiMVlSX2dVa0hEVXljdA?oc=5",
-      "pub": "Sun, 27 Dec 2026 23:50:00 GMT"
+      "title": "배당락 -60포인트였는데 코스피 +1.6%…삼성전자·SK하이닉스가 이긴 이유 - 네이버 프리미엄콘텐츠",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdnNUX0RUalV2ZExhaGJhbWQwRU5aQWw5RW12MnNXZzQ3bUtuMlVWNzZ5djFWYm8tMUxXM3J1eEdiWE9nZWZpdUw0Wmdmc2ZVQWp1WEJBVHdoT1VVanBtSUVaYWtnTkd2eDBJdHFFZGxvaFJUaVR0U0RTeUp3NF9aeE5XUF9CUjc2bGh6NFVyOA?oc=5",
+      "pub": "Tue, 29 Dec 2026 02:02:00 GMT"
     },
     {
-      "title": "美 증시엔 산타 왔는데…코스피, 내년 초에야 매수 확대 기대 [선데이 머니카페] - 서울경제",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE16eURfUHM2bjgycHdhVTI0R1duUTQxZXhzSGY3Z096cG1ZQWp0NW5fd2pQWXJneWdidjJPQ3ViaHk4WjZBREFYNXVWTnpBZTJEUkHSAVNBVV95cUxPM01IWVJRNVkzVnVVZmJReWVDRF9PVVF4QzZaSTVBWVNtVTdacW93Mk5PVFYzYlJRTUJJR205Nks3MDdRcHJHSW82SVZSYko0ZnlEWQ?oc=5",
-      "pub": "Sat, 26 Dec 2026 22:00:00 GMT"
+      "title": "배당락에도 삼전닉스 반등…코스피 장중 5200선 회복 - 매일경제 마켓",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE42UWZYMVhHVWF1bmtWcmUtb3BZTnVhbDBKbllQM0x4T2ZmdmxJVDE0Z0R3OUdLNHRGTFNFQl9SbWlMUEZNMXZMM3d2Wks2TmN4OXc?oc=5",
+      "pub": "Tue, 29 Dec 2026 00:26:01 GMT"
     },
     {
-      "title": "[모닝 리포트] \"2주 연속 오른 코스피, 막판 변수는 수급\" - 뉴스핌",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9SWEI0QUdWWTBnMS1ycFBtUXhDZk9ldjlDUlFNZDhjQ1NLTk5aeGZYTmNlZHN4Mmp2M0NlMjVfWkp5anZxY1hoYUcyZnJhbzVRSFM3M1EzOGQ0XzYw?oc=5",
-      "pub": "Sun, 27 Dec 2026 23:16:00 GMT"
-    },
-    {
-      "title": "삼성전자 배당 받으려면 28일까지 사야…코스피 수급 시험대 - 미주중앙일보",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBjejdCSU5oWnFBeWQ3NHRldy13VDk2ZmIxX0dSVUhwZi1ZQ05fLWFhNDZETmFqUG5oWGV4RmxJa09FRVludEpIN0toRnFpQkRxMnJJeVNzdFFRbTZkNUc4VVd3?oc=5",
-      "pub": "Sun, 27 Dec 2026 06:11:00 GMT"
+      "title": "[마감시황] 코스피, 삼성전자·SK하이닉스 약세에 2% 하락…코스닥 강보합 - 뉴스핌",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBFS1N4bENFak94eFBDR1J6S3pCSk5xSm43ai1kTUlfNXhoem5GaW9VTFR6M0xfbVRucy1RRUN0dlpXUDY4U0w3QmZGeUpkTkdJRHRLZ2pDTHlqNTd6?oc=5",
+      "pub": "Mon, 28 Dec 2026 06:59:00 GMT"
     }
   ],
   "signal": {
-    "text": "소폭 하락권. 패닉셀보다 분할 매수 기회를 살펴보세요.",
-    "type": "neutral"
+    "text": "오늘 시장은 강세입니다. 추격 매수보다 보유 전략이 유리할 수 있어요.",
+    "type": "positive"
   },
-  "one_liner": "코스피 📉 소폭 약세 · 코스닥 📈 소폭 강세"
+  "one_liner": "코스피 🚀 강세 · 코스닥 🚀 강세"
 }
