@@ -1,45 +1,40 @@
 {
-  "updated_at": "2026년 12월 29일 13:04",
-  "updated_date": "2026-12-29",
+  "updated_at": "2026년 12월 30일 11:20",
+  "updated_date": "2026-12-30",
   "kospi": {
-    "price": 5230.28,
-    "change": 91.19,
-    "pct": 1.77,
-    "label": "강세",
-    "emoji": "🚀"
+    "price": 5158.94,
+    "change": -79.5,
+    "pct": -1.52,
+    "label": "약세",
+    "emoji": "🔻"
   },
   "kosdaq": {
-    "price": 755.36,
-    "change": 17.66,
-    "pct": 2.39,
-    "label": "강세",
-    "emoji": "🚀"
+    "price": 768.84,
+    "change": 7.04,
+    "pct": 0.92,
+    "label": "소폭 강세",
+    "emoji": "📈"
   },
   "sp500": {
-    "price": 7418.97,
-    "change": -11.96,
-    "pct": -0.16
+    "price": 7393.4,
+    "change": -25.57,
+    "pct": -0.34
   },
   "nasdaq": {
-    "price": 25090.63,
-    "change": -96.52,
-    "pct": -0.38
+    "price": 24936.33,
+    "change": -154.3,
+    "pct": -0.61
   },
   "usdkrw": {
-    "price": 1333.28,
-    "change": -4.95,
-    "pct": -0.37
+    "price": 1336.68,
+    "change": 5.55,
+    "pct": 0.42
   },
   "news": [
     {
-      "title": "코스피 7764까지 올라야 개미 본전...고점에 물려 29조원 손실 추정 - 조선일보",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSzRnQXA5UWZtUGhmelYtNWYxTTRuUVFXUldsZjdZZXd6M1g1MG1LN01mblVyNWx5dXgyTk9ZNVAwcmlTQmZjRXZEX1dmQU9DVHVGQkYwTHR6cC10b1docEI1akgwOTJtcHJYc0tWcGs4Mm1Yb1N5SW10MTNjX1hIbQ?oc=5",
-      "pub": "Mon, 28 Dec 2026 23:22:00 GMT"
-    },
-    {
-      "title": "“새해에는 제발 돌아와라”…코스피 외국인 비중 8개월 만에 최저 - 매일경제",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5JajFVWmswWmR5NUl5V3QzTkJBa2N5UU1hTDhLSWRNOVV1MWdHZnpPcWpwbWhWOWdhdzB1aXNSWGdrV0RZbC1EUDNoTkU5eUxFWXc?oc=5",
-      "pub": "Sat, 26 Dec 2026 01:27:08 GMT"
+      "title": "올해 증시 폐장 D-1…코스피 시총 10위권 얼마나 바꼈나 - 뉴시스",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5obTZ6WFB1ZEZJdTgzbjNCN1ZJX0gyMHhIMEktSTE0a2RoUTVZbGxZTmEwU3VEeDRlX0QwQTlBQXEyWFRTMkxlNHBFVlp2aklZaGtjeUlhQ01mM0lCcVpCcNIBeEFVX3lxTE5YeS12X3dMUktsa0p1RW8zNnFQclJsQkxSV0dCN0dNY2ZPLXpUZkpDS09sa1V0SVZSUFlNSnlpY0JfdE44TF9oZWVLRmVZSEdMSHo2OWpMczVBbTRObmtiMzViYmxPWjBON1pNN2V2N3BTNTRsZE9Ebw?oc=5",
+      "pub": "Mon, 28 Dec 2026 21:00:00 GMT"
     },
     {
       "title": "얼어붙은 내 주식에 언제 볕 들까…리더스인덱스, “코스피 7764까지 올라야 본전” - 경향신문",
@@ -47,24 +42,29 @@
       "pub": "Mon, 28 Dec 2026 22:27:00 GMT"
     },
     {
-      "title": "배당락 -60포인트였는데 코스피 +1.6%…삼성전자·SK하이닉스가 이긴 이유 - 네이버 프리미엄콘텐츠",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdnNUX0RUalV2ZExhaGJhbWQwRU5aQWw5RW12MnNXZzQ3bUtuMlVWNzZ5djFWYm8tMUxXM3J1eEdiWE9nZWZpdUw0Wmdmc2ZVQWp1WEJBVHdoT1VVanBtSUVaYWtnTkd2eDBJdHFFZGxvaFJUaVR0U0RTeUp3NF9aeE5XUF9CUjc2bGh6NFVyOA?oc=5",
-      "pub": "Tue, 29 Dec 2026 02:02:00 GMT"
+      "title": "\"다 청산당하고 증권사 앱도 안 열었다\"…퇴직금 2억 날리고 퇴근후 배달 뛰는 40대 [2026 코스피 연대기①] - 파이낸셜뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1fdUZUdm9hZzQyOGptRUp0WmgwaDUtX1BCNF85d09IRm9aU3RoaE5kcUh6YnZWcF9DLWRaeGFZalN4dXhEMnhRYlphVHR3TVNpR3RsR2pXLXgtQQ?oc=5",
+      "pub": "Mon, 28 Dec 2026 20:00:00 GMT"
     },
     {
-      "title": "배당락에도 삼전닉스 반등…코스피 장중 5200선 회복 - 매일경제 마켓",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE42UWZYMVhHVWF1bmtWcmUtb3BZTnVhbDBKbllQM0x4T2ZmdmxJVDE0Z0R3OUdLNHRGTFNFQl9SbWlMUEZNMXZMM3d2Wks2TmN4OXc?oc=5",
-      "pub": "Tue, 29 Dec 2026 00:26:01 GMT"
+      "title": "[개장] 코스피, 저가매수 유입 1% 반등… 5200선 회복 - IT조선",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4zdFdqSDZ1VVBUNkhvckVMM3o3RGpWbnBQamNHT2dFQlBOVkRUUnBQQno4NktLUVo4a1J0UUgzX0dMYjN3blMyMGJMVUZlZHdBdHhHUHFJdk44bl9JMEw1OFlZVGdhZG9adEhIMldkYTXSAXRBVV95cUxOMzZWU1B6eENjY2Z0RUcybjU3UjYxc01FbXNVVFBQYWQ0b2NDWjBTQ2lBcmtMMzB2bzFBbm10OHkxUjdNZXpWYmxHaWwwSTlmb1Y3Q2JhWEpTSG9pYkNORkdGY1JGeTNnTENqM09DTW1HbXVVLQ?oc=5",
+      "pub": "Tue, 29 Dec 2026 00:37:22 GMT"
     },
     {
-      "title": "[마감시황] 코스피, 삼성전자·SK하이닉스 약세에 2% 하락…코스닥 강보합 - 뉴스핌",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBFS1N4bENFak94eFBDR1J6S3pCSk5xSm43ai1kTUlfNXhoem5GaW9VTFR6M0xfbVRucy1RRUN0dlpXUDY4U0w3QmZGeUpkTkdJRHRLZ2pDTHlqNTd6?oc=5",
-      "pub": "Mon, 28 Dec 2026 06:59:00 GMT"
+      "title": "'마지막 거래일' 코스피, 1%대 하락 출발…美 증시 약보합 부담 - 연합인포맥스",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB1V2l6d194VXU5aFI0bE9nb2VJaXk0VVR4TXlDY2owbGM4bFItSHJYNXhWeUxsN0tOeHhMd0lhY1ZxTkJTbzgxZDN3UG90T3VPRC1EZy14SjFfaVgtSzBybGpzTUg2UzgwYXJrTE5DVDY?oc=5",
+      "pub": "Wed, 30 Dec 2026 00:27:13 GMT"
+    },
+    {
+      "title": "연말 배당락에도 코스피 상승…담보비율 낮아진 내 주식 반대매매 대응은? - 아시아경제",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA2VF93VDR0V2daRnpzMW94dWt6M2VrYkZ2MU5TUUlvVzlGVVJGSWM0OGFiMjJvY09iLU81ZXJHWlAzWlROSlR2LWI2bUM1UnRVN2N6NFdka1ZGRG1KanFjMWRB?oc=5",
+      "pub": "Wed, 30 Dec 2026 00:27:00 GMT"
     }
   ],
   "signal": {
-    "text": "오늘 시장은 강세입니다. 추격 매수보다 보유 전략이 유리할 수 있어요.",
-    "type": "positive"
+    "text": "소폭 하락권. 패닉셀보다 분할 매수 기회를 살펴보세요.",
+    "type": "neutral"
   },
-  "one_liner": "코스피 🚀 강세 · 코스닥 🚀 강세"
+  "one_liner": "코스피 🔻 약세 · 코스닥 📈 소폭 강세"
 }
