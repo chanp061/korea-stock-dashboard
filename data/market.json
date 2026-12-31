@@ -1,70 +1,70 @@
 {
-  "updated_at": "2026년 12월 30일 11:20",
-  "updated_date": "2026-12-30",
+  "updated_at": "2026년 12월 31일 11:02",
+  "updated_date": "2026-12-31",
   "kospi": {
-    "price": 5158.94,
-    "change": -79.5,
-    "pct": -1.52,
-    "label": "약세",
-    "emoji": "🔻"
+    "price": 5177.8,
+    "change": -60.64,
+    "pct": -1.16,
+    "label": "소폭 약세",
+    "emoji": "📉"
   },
   "kosdaq": {
-    "price": 768.84,
-    "change": 7.04,
-    "pct": 0.92,
-    "label": "소폭 강세",
-    "emoji": "📈"
+    "price": 779.11,
+    "change": 17.31,
+    "pct": 2.27,
+    "label": "강세",
+    "emoji": "🚀"
   },
   "sp500": {
-    "price": 7393.4,
-    "change": -25.57,
-    "pct": -0.34
+    "price": 7331.44,
+    "change": -61.96,
+    "pct": -0.84
   },
   "nasdaq": {
-    "price": 24936.33,
-    "change": -154.3,
-    "pct": -0.61
+    "price": 24729.82,
+    "change": -206.51,
+    "pct": -0.83
   },
   "usdkrw": {
-    "price": 1336.68,
-    "change": 5.55,
-    "pct": 0.42
+    "price": 1332.29,
+    "change": -2.46,
+    "pct": -0.18
   },
   "news": [
     {
-      "title": "올해 증시 폐장 D-1…코스피 시총 10위권 얼마나 바꼈나 - 뉴시스",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5obTZ6WFB1ZEZJdTgzbjNCN1ZJX0gyMHhIMEktSTE0a2RoUTVZbGxZTmEwU3VEeDRlX0QwQTlBQXEyWFRTMkxlNHBFVlp2aklZaGtjeUlhQ01mM0lCcVpCcNIBeEFVX3lxTE5YeS12X3dMUktsa0p1RW8zNnFQclJsQkxSV0dCN0dNY2ZPLXpUZkpDS09sa1V0SVZSUFlNSnlpY0JfdE44TF9oZWVLRmVZSEdMSHo2OWpMczVBbTRObmtiMzViYmxPWjBON1pNN2V2N3BTNTRsZE9Ebw?oc=5",
-      "pub": "Mon, 28 Dec 2026 21:00:00 GMT"
+      "title": "\"코스피는 23% 올랐다는데 내 주식은\"…10종목 중 7개 떨어졌다 [2026 코스피 연대기③] - 파이낸셜뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9oWG1pVGhWc0xrTUJKLVdjT2tvc2l4V2VKWTFnVG8teVY0NmtyeURGMDZHdXNTWmRpY2dncHV1czVfMDVEbV9JTVdFTTlzeG0yRWtqYWV0QjVOUQ?oc=5",
+      "pub": "Wed, 30 Dec 2026 21:40:12 GMT"
     },
     {
-      "title": "얼어붙은 내 주식에 언제 볕 들까…리더스인덱스, “코스피 7764까지 올라야 본전” - 경향신문",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9wczBpUkx4RkItYll1QzBrWmFwTjJabFlsT09wTWVVc1VDbVdGY3RtRkJNb0tDazZWU1UzMXlFejc3NnFIN1RraGVVWWtLQWhOWFdGaWRtMzNFZ9IBX0FVX3lxTE5ZQ3ZaR3g2bFVUZEFJWGZhMFNYSzRSUDVTUGxZZ3NnNE9tSC1kbWpwQ3ZaSEFWOER3N3NnZmR6R1Vhc3dIelJtSXNvTDU2X0dOS3FaZUh5SnhrdVZwU19B?oc=5",
-      "pub": "Mon, 28 Dec 2026 22:27:00 GMT"
+      "title": "KB證, 1월 코스피 4800~6500 전망…“외국인 복귀, 첫 10거래일이 중요” - Chosunbiz",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONnVCUkpXRlhYMld0TC1Vc1pTX2FRTHZMLTlaWUFIaGFsTHpFX2ZfZGR4X0hVc2tVdUwyamtQdk9RUVRlQVlSck1uVTliMnl6SmRHa3dmSmlkVnMwMUMyRk1mdjlYYWxaUGd3TnJDQXF6anZvT1RlQ3QwVDNvX0NMOXVITVNWRGR60gGcAUFVX3lxTE45cTloMEhxYVAyeDFFQmg4OUU3ZnZQRjd0R3R3M1ZpRWptblVYeHdrVlhlcDNuSDlUVzZKcEtIb2tHRDdjN2k1cmxlS2toZW1mQ3VCQWJ6QmM2YXM5QlkxZDNYTWl1S1FDa1k5M3plZXM0ZXdhSTFyR1BxV3IxYXRIWUh6aEZiTGZsQ1hlNVM4OU9HbWlEanVlY2t3cQ?oc=5",
+      "pub": "Wed, 30 Dec 2026 22:30:00 GMT"
     },
     {
-      "title": "\"다 청산당하고 증권사 앱도 안 열었다\"…퇴직금 2억 날리고 퇴근후 배달 뛰는 40대 [2026 코스피 연대기①] - 파이낸셜뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1fdUZUdm9hZzQyOGptRUp0WmgwaDUtX1BCNF85d09IRm9aU3RoaE5kcUh6YnZWcF9DLWRaeGFZalN4dXhEMnhRYlphVHR3TVNpR3RsR2pXLXgtQQ?oc=5",
-      "pub": "Mon, 28 Dec 2026 20:00:00 GMT"
-    },
-    {
-      "title": "[개장] 코스피, 저가매수 유입 1% 반등… 5200선 회복 - IT조선",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4zdFdqSDZ1VVBUNkhvckVMM3o3RGpWbnBQamNHT2dFQlBOVkRUUnBQQno4NktLUVo4a1J0UUgzX0dMYjN3blMyMGJMVUZlZHdBdHhHUHFJdk44bl9JMEw1OFlZVGdhZG9adEhIMldkYTXSAXRBVV95cUxOMzZWU1B6eENjY2Z0RUcybjU3UjYxc01FbXNVVFBQYWQ0b2NDWjBTQ2lBcmtMMzB2bzFBbm10OHkxUjdNZXpWYmxHaWwwSTlmb1Y3Q2JhWEpTSG9pYkNORkdGY1JGeTNnTENqM09DTW1HbXVVLQ?oc=5",
-      "pub": "Tue, 29 Dec 2026 00:37:22 GMT"
-    },
-    {
-      "title": "'마지막 거래일' 코스피, 1%대 하락 출발…美 증시 약보합 부담 - 연합인포맥스",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB1V2l6d194VXU5aFI0bE9nb2VJaXk0VVR4TXlDY2owbGM4bFItSHJYNXhWeUxsN0tOeHhMd0lhY1ZxTkJTbzgxZDN3UG90T3VPRC1EZy14SjFfaVgtSzBybGpzTUg2UzgwYXJrTE5DVDY?oc=5",
-      "pub": "Wed, 30 Dec 2026 00:27:13 GMT"
+      "title": "안전벨트 계속 매야 할 ‘롤러코스피’[포럼] - 문화일보",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBrdWJYbWxMX3JVLThiWnAyTURGT0pvcWZEeUJzVVJlRGlnTlFCNVdFZmpPSUtCOFVfV1lYZTFNRDZPc1ZWWDFhSXY5NnBSTG9D?oc=5",
+      "pub": "Thu, 31 Dec 2026 01:57:18 GMT"
     },
     {
       "title": "연말 배당락에도 코스피 상승…담보비율 낮아진 내 주식 반대매매 대응은? - 아시아경제",
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA2VF93VDR0V2daRnpzMW94dWt6M2VrYkZ2MU5TUUlvVzlGVVJGSWM0OGFiMjJvY09iLU81ZXJHWlAzWlROSlR2LWI2bUM1UnRVN2N6NFdka1ZGRG1KanFjMWRB?oc=5",
       "pub": "Wed, 30 Dec 2026 00:27:00 GMT"
+    },
+    {
+      "title": "[스타트 경제] ‘9천' 찍고 반토막...롤러코스터 탄 코스피, 2027년 전망도 극과 극? - YTN",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBhRXhBNnpnd2ozaTdNLUxvX0hzVHh0TWl6enhuMkhtRDkwemY4ZXZTbEJ0eHRXUVVscEkxRVlsUi03UXNKQml3dnZlZGVLOWgtbjVtZGhjSG95RnJXVFE?oc=5",
+      "pub": "Wed, 30 Dec 2026 22:27:00 GMT"
+    },
+    {
+      "title": "얼어붙은 내 주식에 언제 볕 들까…리더스인덱스, “코스피 7764까지 올라야 본전” - 경향신문",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9wczBpUkx4RkItYll1QzBrWmFwTjJabFlsT09wTWVVc1VDbVdGY3RtRkJNb0tDazZWU1UzMXlFejc3NnFIN1RraGVVWWtLQWhOWFdGaWRtMzNFZ9IBX0FVX3lxTE5ZQ3ZaR3g2bFVUZEFJWGZhMFNYSzRSUDVTUGxZZ3NnNE9tSC1kbWpwQ3ZaSEFWOER3N3NnZmR6R1Vhc3dIelJtSXNvTDU2X0dOS3FaZUh5SnhrdVZwU19B?oc=5",
+      "pub": "Mon, 28 Dec 2026 22:27:00 GMT"
     }
   ],
   "signal": {
-    "text": "소폭 하락권. 패닉셀보다 분할 매수 기회를 살펴보세요.",
+    "text": "소폭 상승권. 뚜렷한 방향성보다 관망이 적절합니다.",
     "type": "neutral"
   },
-  "one_liner": "코스피 🔻 약세 · 코스닥 📈 소폭 강세"
+  "one_liner": "코스피 📉 소폭 약세 · 코스닥 🚀 강세"
 }
