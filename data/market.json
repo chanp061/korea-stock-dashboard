@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027년 01월 01일 11:19",
-  "updated_date": "2027-01-01",
+  "updated_at": "2027년 01월 02일 11:20",
+  "updated_date": "2027-01-02",
   "kospi": {
     "price": 5177.8,
     "change": -60.64,
@@ -26,30 +26,30 @@
     "pct": -0.96
   },
   "usdkrw": {
-    "price": 1330.31,
-    "change": 0.01,
-    "pct": 0.0
+    "price": 1326.8,
+    "change": -3.5,
+    "pct": -0.26
   },
   "news": [
     {
-      "title": "코스피 전망과 매수 의견 93%, 불안할수록 낙관론에 끌리는 심리를 다루는 질문 - 네이버 프리미엄콘텐츠",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQlRlckhkVEQyd3lwSzA4NUxTYkVURjZaMzZFRTZKNnluNy1JbFk0SDZZS25CWmlSR1ZKMjVWWTcybUh4aVhKUjNKRnhlY2VpVXFGb0hDbVd2N0I2WnBBdWVjTDBKU3FqcGlxN1ZRTlBqQ3B3cFhFRjBNNjRjeUlkWElUcUhER3lRUE9iN2RHaFBqQQ?oc=5",
-      "pub": "Thu, 31 Dec 2026 07:00:00 GMT"
+      "title": "“코스피 반 토막이 버블 붕괴? ‘이 증시’ 붕괴 확률, 70% 넘어” - 조선일보",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdW1XSWUwc3VyeHFLcXVNZWIyNlF6Vm83UUxFeEt2QzRDSEhMcEJUM05tV1FKWF9DWi11UWl0MG1fTGNDTFdkandpQVhDYnpqdzJDRGMzM0haV0o3cUxCa3FHekJobndfSjlFX19XWDhTVFN3QlA1QVkxVDY3TGlyY2xSZERRNWRkUXFZ?oc=5",
+      "pub": "Sat, 02 Jan 2027 00:40:00 GMT"
     },
     {
-      "title": "“10년 전 1억, 3등분했더니 수익은 높고 낙폭은 절반”…롤러코스피 겪었다면 내년 ‘이것’ 주목해야 [‘주린이’ 1억 벌기 프로젝트] - 헤럴드경제",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1teW1ZeVh0RWF2OXA3Sy1lc1pTMVJsRjE2dDQzZ3hyMWQ3ZTBWeFFuTGhkX1BXT0ZBSUw1WkFqTEdDS1pnS2NadmhGbWlaanUxWXpPZ1d0SQ?oc=5",
-      "pub": "Thu, 31 Dec 2026 04:25:39 GMT"
+      "title": "\"새해엔 주식 오른다더니\"…코스피 46년 기록에 담긴 반전 - 뉴시스",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5HbjRtbUt5akJIZkk3WnVDMGpsSFZZd1pJbTM1SnV6WG5TQjVHa1pWOG5sMVg2aHlJYjRtZzlPcllZeThJNlRJZFhQcWV5a0JzOXlLcFF0VF93eUp1UkhJNdIBeEFVX3lxTFA4dVQ3bThlM1R2UnNKMXFqR1BrZ0JJbTZTT3I0bW4xRW85Qy1tV1NLVk4yNURwT0pZVUdwbEdjTDU0Z3J5anBoYXJrQmhscVl0SjN6Qi0zQlhIRm9QcWQwakFsUE1jZXNCbDAyd0RoRnVvRUZOOHY5NA?oc=5",
+      "pub": "Sat, 02 Jan 2027 01:41:00 GMT"
     },
     {
-      "title": "안전벨트 계속 매야 할 ‘롤러코스피’[포럼] - 문화일보",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBrdWJYbWxMX3JVLThiWnAyTURGT0pvcWZEeUJzVVJlRGlnTlFCNVdFZmpPSUtCOFVfV1lYZTFNRDZPc1ZWWDFhSXY5NnBSTG9D?oc=5",
-      "pub": "Thu, 31 Dec 2026 01:57:18 GMT"
+      "title": "코스피 7000 찍어도 안착은 글쎄…삼전·하이닉스 전고점 회복도 난망 [2027 주식투자 가이드] - 한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB5N0dIQzZXSWpkNFlybGxVOEMwNGQwcHpyblg4TUduUXlyb3NHYThkUXB5LTdZbDREMHZpV3ExNW5EZ3lYbEw2RTlhMW9vay1DaVZpYVFOeWJfQQ?oc=5",
+      "pub": "Mon, 28 Dec 2026 08:00:00 GMT"
     },
     {
-      "title": "'삼전닉스 가즈아' 외치더니…코스피, 사상 최초 거래대금 '1경' 돌파 - 한국경제",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ETnc0T1pCRmMwSU95bTFFNV8zYzNUY1VoYUh3cncycWRGdW41M3QxeHVKb2dSdG9MaWREWlVRWWFUanNaWlowWlFZX3YydG9wTWg1X0RueVloUQ?oc=5",
-      "pub": "Thu, 31 Dec 2026 06:03:09 GMT"
+      "title": "“코스피 1만 시대 꿈꿨는데”…5100선으로 밀린 코스피, 올해는 웃을까 - 매일경제 마켓",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1BU2FwdkpReHAtZEV1Q1dQcWNCMkwzNXlDNmlGTzB0a0dkbGptSTBfZFdIQmZ5a1h4blZGb1hwYkpRbTFpN2x0bURnYUZGempneWc?oc=5",
+      "pub": "Fri, 01 Jan 2027 05:08:15 GMT"
     },
     {
       "title": "KB증권, 1월 코스피 4800~6500 전망…첫 10거래일 관건 - 이투데이",
@@ -57,9 +57,9 @@
       "pub": "Thu, 31 Dec 2026 02:58:00 GMT"
     },
     {
-      "title": "\"코스피는 23% 올랐다는데 내 주식은\"…10종목 중 7개 떨어졌다 [2026 코스피 연대기③] - 파이낸셜뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9oWG1pVGhWc0xrTUJKLVdjT2tvc2l4V2VKWTFnVG8teVY0NmtyeURGMDZHdXNTWmRpY2dncHV1czVfMDVEbV9JTVdFTTlzeG0yRWtqYWV0QjVOUQ?oc=5",
-      "pub": "Wed, 30 Dec 2026 21:40:12 GMT"
+      "title": "코스피 전망과 매수 의견 93%, 불안할수록 낙관론에 끌리는 심리를 다루는 질문 - 네이버 프리미엄콘텐츠",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQlRlckhkVEQyd3lwSzA4NUxTYkVURjZaMzZFRTZKNnluNy1JbFk0SDZZS25CWmlSR1ZKMjVWWTcybUh4aVhKUjNKRnhlY2VpVXFGb0hDbVd2N0I2WnBBdWVjTDBKU3FqcGlxN1ZRTlBqQ3B3cFhFRjBNNjRjeUlkWElUcUhER3lRUE9iN2RHaFBqQQ?oc=5",
+      "pub": "Thu, 31 Dec 2026 07:00:00 GMT"
     }
   ],
   "signal": {
